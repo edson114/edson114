@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 538.1444711064165,
- "next_id": 37,
+ "cash": 516.8586730690304,
+ "next_id": 39,
  "positions": [
   {
    "id": 1,
@@ -702,12 +702,15 @@
    "score": 60.0,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 46.35,
+   "status": "closed",
+   "value_usd": 46.13,
    "filled_ts": "2026-11-26T03:15:00+00:00",
    "journal_id": 28,
-   "last_price": 0.009192011821743059,
-   "event": "NONE"
+   "last_price": 0.009148799927402088,
+   "event": "NONE",
+   "closed_ts": "2026-11-29T03:47:46.520905+00:00",
+   "ret": -0.039746748474133176,
+   "ret_net": -0.07740373873004958
   },
   {
    "id": 31,
@@ -748,10 +751,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 44.1,
+   "value_usd": 44.41,
    "filled_ts": "2026-11-27T08:30:00+00:00",
    "journal_id": 30,
-   "last_price": 0.01719008633975272,
+   "last_price": 0.017312126545683967,
    "event": "NONE"
   },
   {
@@ -793,10 +796,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 53.55,
+   "value_usd": 49.12,
    "filled_ts": "2026-11-27T05:15:00+00:00",
    "journal_id": 32,
-   "last_price": 0.006787996630521922,
+   "last_price": 0.006226499921901815,
    "event": "NONE"
   },
   {
@@ -837,14 +840,58 @@
    "score": 58.8,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "closed",
+   "value_usd": 32.58,
+   "filled_ts": "2026-11-28T23:00:00+00:00",
+   "journal_id": 34,
+   "last_price": 0.0001967829762408548,
+   "event": "STOP",
+   "closed_ts": "2026-11-29T03:47:46.520905+00:00",
+   "ret": -0.3217127208755367,
+   "ret_net": -0.34831222201767253
+  },
+  {
+   "id": 37,
+   "symbol": "BITGOIN",
+   "contract": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+   "pool": "HFVPB5T7LZnSxocPrijaJwxPaws7c7VJUorWNLorGreb",
+   "chain": "solana",
+   "scan_ts": "2026-11-29T03:47:46.520905+00:00",
+   "action": "WAIT",
+   "price": 15403.95,
+   "entry": 13731.213058133555,
+   "stop": 8925.288487786811,
+   "score": 61.8,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 38,
+   "symbol": "BRUH",
+   "contract": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+   "pool": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+   "chain": "solana",
+   "scan_ts": "2026-11-29T03:47:46.520905+00:00",
+   "action": "WAIT",
+   "price": 0.01134,
+   "entry": 0.012275834455944126,
+   "stop": 0.010281932366744472,
+   "score": 54.2,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 33,
- "last_run": "2026-11-28T22:50:25.862229+00:00",
+ "runs": 34,
+ "last_run": "2026-11-29T03:47:46.520905+00:00",
  "last_log": [
-  "$PUMPCHAN: closed (stopped out), -18% after costs, $-9.17",
-  "$STEADY (score 59): WAIT, buy if it reaches 0.00024442 within 24h, stop 0.000165787"
+  "$VINE: closed (72h time limit), -8% after costs, $-3.87",
+  "$STEADY: bought $50 at 0.00024442",
+  "$STEADY: closed (stopped out), -35% after costs, $-17.42",
+  "$BITGOIN (score 62): WAIT, buy if it reaches 13731.2 within 24h, stop 8925.29",
+  "$BRUH (score 54): WAIT, buy if it reaches 0.0122758 within 24h, stop 0.0102819"
  ]
 }
