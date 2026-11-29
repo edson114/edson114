@@ -33,3 +33,5 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 32,OPEN,MIHAO,4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump,2026-11-27,0.00609,50.00,8210.180624,0,0,,,,,no,yes,"paper bot, BUY NOW, score 60"
 33,CLOSED,PUMPCHAN,Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump,2026-11-27,0.01603,50.00,3119.151591,3119.151591,40.83,2026-11-28,0.01309116667,-9.17,-18.3,no,yes,"paper bot, BUY NOW, score 67 | paper bot exit: STOP"
 34,CLOSED,STEADY,AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT,2026-11-28,0.0002444203591,50.00,204565.6106,204565.6106,32.58,2026-11-29,0.0001592857607,-17.42,-34.8,no,yes,"paper bot, WAIT, score 59 | paper bot exit: STOP"
+35,OPEN,BITGOIN,6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ,2026-11-29,13731.21306,50.00,0.003641338882,0,0,,,,,no,yes,"paper bot, WAIT, score 62"
+36,OPEN,BRUH,PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump,2026-11-29,0.01227583446,50.00,4073.04287,0,0,,,,,no,yes,"paper bot, WAIT, score 54"

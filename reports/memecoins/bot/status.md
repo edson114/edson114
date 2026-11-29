@@ -1,10 +1,10 @@
-# Paper Bot: 2026-11-29 03:47 UTC
+# Paper Bot: 2026-11-29 13:30 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $710.39** (-29.0% vs the $1,000 start). Cash $516.86, 2 open, 2 pending, 32 closed. Runs: 34.
+**Equity: $699.46** (-30.1% vs the $1,000 start). Cash $516.86, 4 open, 0 pending, 32 closed. Runs: 35.
 
-Phase 1 progress: 32/50 closed trades (2 open)  
+Phase 1 progress: 32/50 closed trades (4 open)  
 Win rate: 6% (2 wins, 30 losses)  
 Average win: +61.7%   Average loss: -23.0%  
 Expectancy: -17.7% per trade  
@@ -16,15 +16,10 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 32 | $CATE | 0.0187257 | 0.0173121 | $44.41 | -11% | 0.0159168 | 2026-11-27T08:30 |
-| 34 | $mihao | 0.00609 | 0.0062265 | $49.12 | -2% | 0.0051765 | 2026-11-27T05:15 |
-
-## Waiting for entry
-
-| # | Coin | Score | Entry | Stop | Expires |
-|---|---|---|---|---|---|
-| 37 | $BITGOIN | 62 | 13731.2 | 8925.29 | 11-30 03:47 |
-| 38 | $BRUH | 54 | 0.0122758 | 0.0102819 | 11-30 03:47 |
+| 32 | $CATE | 0.0187257 | 0.0175102 | $44.92 | -10% | 0.0159168 | 2026-11-27T08:30 |
+| 34 | $mihao | 0.00609 | 0.00595211 | $46.95 | -6% | 0.0051765 | 2026-11-27T05:15 |
+| 37 | $BITGOIN | 13731.2 | 12953.6 | $45.32 | -9% | 8925.29 | 2026-11-29T04:00 |
+| 38 | $BRUH | 0.0122758 | 0.0116047 | $45.41 | -9% | 0.0102819 | 2026-11-29T12:45 |
 
 ## Last closed
 
@@ -43,8 +38,5 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Last run
 
-- $VINE: closed (72h time limit), -8% after costs, $-3.87
-- $STEADY: bought $50 at 0.00024442
-- $STEADY: closed (stopped out), -35% after costs, $-17.42
-- $BITGOIN (score 62): WAIT, buy if it reaches 13731.2 within 24h, stop 8925.29
-- $BRUH (score 54): WAIT, buy if it reaches 0.0122758 within 24h, stop 0.0102819
+- $BITGOIN: bought $50 at 13731.2
+- $BRUH: bought $50 at 0.0122758
