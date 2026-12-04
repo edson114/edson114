@@ -47,3 +47,4 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 46,CLOSED,QI,8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ,2026-12-04,0.001800048272,50.00,27777.03285,27777.03285,32.29,2026-12-04,0.001162472839,-17.71,-35.4,no,yes,"paper bot, WAIT, score 67 | paper bot exit: STOP"
 47,OPEN,BB84,BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq,2026-12-04,0.0002053724157,50.00,243460.1543,0,0,,,,,no,yes,"paper bot, WAIT, score 63"
 48,CLOSED,EMMY,4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump,2026-12-04,0.001186483286,50.00,42141.34373,42141.34373,63.65,2026-12-04,0.001510439752,13.65,27.3,no,yes,"paper bot, WAIT, score 53 | paper bot exit: TARGET"
+49,CLOSED,BRUH,PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump,2026-12-04,0.008095491649,50.00,6176.277139,6176.277139,38.68,2026-12-04,0.006262497862,-11.32,-22.6,no,yes,"paper bot, WAIT, score 67 | paper bot exit: STOP"
