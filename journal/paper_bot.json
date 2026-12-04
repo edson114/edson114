@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 404.81881927203517,
- "next_id": 52,
+ "cash": 400.7608262891204,
+ "next_id": 54,
  "positions": [
   {
    "id": 1,
@@ -1105,10 +1105,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 52.31,
+   "value_usd": 60.66,
    "filled_ts": "2026-12-03T16:30:00+00:00",
    "journal_id": 44,
-   "last_price": 0.0005004494997240454,
+   "last_price": 0.0005802937100587753,
    "event": "NONE"
   },
   {
@@ -1149,8 +1149,15 @@
    "score": 66.6,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 32.29,
+   "filled_ts": "2026-12-04T06:45:00+00:00",
+   "journal_id": 46,
+   "last_price": 0.001171548131950256,
+   "event": "STOP",
+   "closed_ts": "2026-12-04T15:00:09.493586+00:00",
+   "ret": -0.32783985393006143,
+   "ret_net": -0.35419907534456885
   },
   {
    "id": 50,
@@ -1166,8 +1173,12 @@
    "score": 62.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 51.2,
+   "filled_ts": "2026-12-04T10:00:00+00:00",
+   "journal_id": 47,
+   "last_price": 0.00021889867144411182,
+   "event": "NONE"
   },
   {
    "id": 51,
@@ -1183,20 +1194,60 @@
    "score": 53.3,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "closed",
+   "value_usd": 63.65,
+   "filled_ts": "2026-12-04T06:45:00+00:00",
+   "journal_id": 48,
+   "last_price": 1.4257032575255706e-06,
+   "event": "TARGET",
+   "closed_ts": "2026-12-04T15:00:09.493586+00:00",
+   "ret": 0.32499999999999996,
+   "ret_net": 0.27303921568627443
+  },
+  {
+   "id": 52,
+   "symbol": "BRUH",
+   "contract": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+   "pool": "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv",
+   "chain": "solana",
+   "scan_ts": "2026-12-04T15:00:09.493586+00:00",
+   "action": "WAIT",
+   "price": 0.008889,
+   "entry": 0.008095491649035336,
+   "stop": 0.006518110019251369,
+   "score": 66.6,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 53,
+   "symbol": "Jellykit",
+   "contract": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+   "pool": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+   "chain": "solana",
+   "scan_ts": "2026-12-04T15:00:09.493586+00:00",
+   "action": "WAIT",
+   "price": 0.0002047,
+   "entry": 0.00023278419039009547,
+   "stop": 0.00018874941042039745,
+   "score": 57.6,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 42,
- "last_run": "2026-12-04T06:02:36.822686+00:00",
+ "runs": 43,
+ "last_run": "2026-12-04T15:00:09.493586+00:00",
  "last_log": [
-  "$CATE: closed (stopped out), -18% after costs, $-9.17",
-  "$FI: closed (took profits), +27% after costs, $+13.65",
-  "$FIONA: bought $50 at 0.000459568",
-  "$MARS: bought $50 at 0.0007588",
-  "$MARS: closed (stopped out), -38% after costs, $-18.77",
-  "$QI (score 67): WAIT, buy if it reaches 0.00180005 within 24h, stop 0.00120992",
-  "$BB84 (score 63): WAIT, buy if it reaches 0.000205372 within 24h, stop 0.000156983",
-  "$Emmy (score 53): WAIT, buy if it reaches 0.00118648 within 24h, stop 0.000771214"
+  "$QI: bought $50 at 0.00180005",
+  "$QI: closed (stopped out), -35% after costs, $-17.71",
+  "$BB84: bought $50 at 0.000205372",
+  "$Emmy: bought $50 at 0.00118648",
+  "$Emmy: closed (took profits), +27% after costs, $+13.65",
+  "$BRUH (score 67): WAIT, buy if it reaches 0.00809549 within 24h, stop 0.00651811",
+  "$Jellykit (score 58): WAIT, buy if it reaches 0.000232784 within 24h, stop 0.000188749"
  ]
 }
