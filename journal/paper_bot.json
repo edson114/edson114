@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 389.4397486642668,
- "next_id": 55,
+ "cash": 366.9933029850394,
+ "next_id": 57,
  "positions": [
   {
    "id": 1,
@@ -1105,10 +1105,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 68.79,
+   "value_usd": 52.01,
    "filled_ts": "2026-12-03T16:30:00+00:00",
    "journal_id": 44,
-   "last_price": 0.0006580587204653487,
+   "last_price": 0.0004975558296432143,
    "event": "NONE"
   },
   {
@@ -1173,12 +1173,15 @@
    "score": 62.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 41.86,
+   "status": "closed",
+   "value_usd": 36.72,
    "filled_ts": "2026-12-04T10:00:00+00:00",
    "journal_id": 47,
-   "last_price": 0.0001789347698331832,
-   "event": "NONE"
+   "last_price": 0.00013194188858530582,
+   "event": "STOP",
+   "closed_ts": "2026-12-05T04:26:56.136866+00:00",
+   "ret": -0.2356198896492231,
+   "ret_net": -0.2655955802512143
   },
   {
    "id": 51,
@@ -1259,15 +1262,58 @@
    "score": 62.1,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "closed",
+   "value_usd": 40.83,
+   "filled_ts": "2026-12-05T00:00:00+00:00",
+   "journal_id": 50,
+   "last_price": 1.2032697833926567e-06,
+   "event": "STOP",
+   "closed_ts": "2026-12-05T04:26:56.136866+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
+  },
+  {
+   "id": 55,
+   "symbol": "TROLL",
+   "contract": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "pool": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+   "chain": "solana",
+   "scan_ts": "2026-12-05T04:26:56.136866+00:00",
+   "action": "WAIT",
+   "price": 0.01902,
+   "entry": 0.019178270538532972,
+   "stop": 0.016301529957753025,
+   "score": 52.5,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 56,
+   "symbol": "Suzy",
+   "contract": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+   "pool": "8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ",
+   "chain": "solana",
+   "scan_ts": "2026-12-05T04:26:56.136866+00:00",
+   "action": "WAIT",
+   "price": 0.0002624,
+   "entry": 0.00023114258075404012,
+   "stop": 0.0001785858336955746,
+   "score": 49.2,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 44,
- "last_run": "2026-12-04T22:35:04.240328+00:00",
+ "runs": 45,
+ "last_run": "2026-12-05T04:26:56.136866+00:00",
  "last_log": [
-  "$BRUH: bought $50 at 0.00809549",
-  "$BRUH: closed (stopped out), -23% after costs, $-11.32",
-  "$Seg (score 62): WAIT, buy if it reaches 0.000254452 within 24h, stop 0.000216284"
+  "$BB84: closed (stopped out), -27% after costs, $-13.28",
+  "$Seg: bought $50 at 0.000254452",
+  "$Seg: closed (stopped out), -18% after costs, $-9.17",
+  "$TROLL (score 52): WAIT, buy if it reaches 0.0191783 within 24h, stop 0.0163015",
+  "$Suzy (score 49): WAIT, buy if it reaches 0.000231143 within 24h, stop 0.000178586"
  ]
 }
