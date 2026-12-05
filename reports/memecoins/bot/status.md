@@ -1,8 +1,8 @@
-# Paper Bot: 2026-12-05 14:28 UTC
+# Paper Bot: 2026-12-05 22:21 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $542.50** (-45.7% vs the $1,000 start). Cash $444.94, 1 open, 1 pending, 51 closed. Runs: 46.
+**Equity: $542.15** (-45.8% vs the $1,000 start). Cash $494.94, 1 open, 0 pending, 51 closed. Runs: 47.
 
 Phase 1 progress: 51/50 closed trades (1 open)  
 Win rate: 8% (4 wins, 47 losses)  
@@ -15,13 +15,7 @@ Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 55 | $TROLL | 0.0191783 | 0.0189884 | $47.56 | -5% | 0.0163015 | 2026-12-05T07:15 |
-
-## Waiting for entry
-
-| # | Coin | Score | Entry | Stop | Expires |
-|---|---|---|---|---|---|
-| 53 | $Jellykit | 58 | 0.000232784 | 0.000188749 | 12-05 15:00 |
+| 55 | $TROLL | 0.0191783 | 0.018849 | $47.21 | -6% | 0.0163015 | 2026-12-05T07:15 |
 
 ## Last closed
 
@@ -40,8 +34,5 @@ Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 ## Last run
 
-- $FIONA: closed (stopped out), -18% after costs, $-9.17
-- $TROLL: bought $50 at 0.0191783
-- $Suzy: bought $50 at 0.000231143
-- $Suzy: closed (stopped out), -26% after costs, $-12.88
+- $Jellykit: entry 0.000232784 never reached, order expired
 - daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 444.9427892808766,
+ "cash": 494.9427892808766,
  "next_id": 57,
  "positions": [
   {
@@ -1248,8 +1248,9 @@
    "score": 57.6,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "expired",
+   "value_usd": 50.0,
+   "closed_ts": "2026-12-05T22:21:41.679604+00:00"
   },
   {
    "id": 54,
@@ -1290,10 +1291,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 47.56,
+   "value_usd": 47.21,
    "filled_ts": "2026-12-05T07:15:00+00:00",
    "journal_id": 51,
-   "last_price": 0.018988405588363465,
+   "last_price": 0.018848967868699794,
    "event": "NONE"
   },
   {
@@ -1321,13 +1322,10 @@
    "ret_net": -0.2576769407499224
   }
  ],
- "runs": 46,
- "last_run": "2026-12-05T14:28:05.792651+00:00",
+ "runs": 47,
+ "last_run": "2026-12-05T22:21:41.679604+00:00",
  "last_log": [
-  "$FIONA: closed (stopped out), -18% after costs, $-9.17",
-  "$TROLL: bought $50 at 0.0191783",
-  "$Suzy: bought $50 at 0.000231143",
-  "$Suzy: closed (stopped out), -26% after costs, $-12.88",
+  "$Jellykit: entry 0.000232784 never reached, order expired",
   "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
  ]
 }
