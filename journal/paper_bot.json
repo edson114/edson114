@@ -1,7 +1,7 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 366.9933029850394,
+ "cash": 444.9427892808766,
  "next_id": 57,
  "positions": [
   {
@@ -1104,12 +1104,15 @@
    "score": 70.1,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 52.01,
+   "status": "closed",
+   "value_usd": 40.83,
    "filled_ts": "2026-12-03T16:30:00+00:00",
    "journal_id": 44,
-   "last_price": 0.0004975558296432143,
-   "event": "NONE"
+   "last_price": 0.0004292390124208979,
+   "event": "STOP",
+   "closed_ts": "2026-12-05T14:28:05.792651+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
   },
   {
    "id": 48,
@@ -1286,8 +1289,12 @@
    "score": 52.5,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 47.56,
+   "filled_ts": "2026-12-05T07:15:00+00:00",
+   "journal_id": 51,
+   "last_price": 0.018988405588363465,
+   "event": "NONE"
   },
   {
    "id": 56,
@@ -1303,17 +1310,24 @@
    "score": 49.2,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 37.12,
+   "filled_ts": "2026-12-05T09:45:00+00:00",
+   "journal_id": 52,
+   "last_price": 0.00023434933757970355,
+   "event": "STOP",
+   "closed_ts": "2026-12-05T14:28:05.792651+00:00",
+   "ret": -0.2273780403723682,
+   "ret_net": -0.2576769407499224
   }
  ],
- "runs": 45,
- "last_run": "2026-12-05T04:26:56.136866+00:00",
+ "runs": 46,
+ "last_run": "2026-12-05T14:28:05.792651+00:00",
  "last_log": [
-  "$BB84: closed (stopped out), -27% after costs, $-13.28",
-  "$Seg: bought $50 at 0.000254452",
-  "$Seg: closed (stopped out), -18% after costs, $-9.17",
-  "$TROLL (score 52): WAIT, buy if it reaches 0.0191783 within 24h, stop 0.0163015",
-  "$Suzy (score 49): WAIT, buy if it reaches 0.000231143 within 24h, stop 0.000178586"
+  "$FIONA: closed (stopped out), -18% after costs, $-9.17",
+  "$TROLL: bought $50 at 0.0191783",
+  "$Suzy: bought $50 at 0.000231143",
+  "$Suzy: closed (stopped out), -26% after costs, $-12.88",
+  "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
  ]
 }
