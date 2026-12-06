@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 494.9427892808766,
- "next_id": 57,
+ "cash": 344.9427892808766,
+ "next_id": 60,
  "positions": [
   {
    "id": 1,
@@ -1291,10 +1291,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 47.21,
+   "value_usd": 49.86,
    "filled_ts": "2026-12-05T07:15:00+00:00",
    "journal_id": 51,
-   "last_price": 0.018848967868699794,
+   "last_price": 0.0199035828003675,
    "event": "NONE"
   },
   {
@@ -1320,12 +1320,64 @@
    "closed_ts": "2026-12-05T14:28:05.792651+00:00",
    "ret": -0.2273780403723682,
    "ret_net": -0.2576769407499224
+  },
+  {
+   "id": 57,
+   "symbol": "mihao",
+   "contract": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "chain": "solana",
+   "scan_ts": "2026-12-06T04:00:12.751468+00:00",
+   "action": "WAIT",
+   "price": 0.002876,
+   "entry": 0.002741374739128049,
+   "stop": 0.0023301685282588417,
+   "score": 58.0,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 58,
+   "symbol": "CLAUDIA",
+   "contract": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "chain": "solana",
+   "scan_ts": "2026-12-06T04:00:12.751468+00:00",
+   "action": "BUY NOW",
+   "price": 0.01101,
+   "entry": 0.01101,
+   "stop": 0.0093585,
+   "score": 55.4,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 59,
+   "symbol": "QI",
+   "contract": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+   "chain": "solana",
+   "scan_ts": "2026-12-06T04:00:12.751468+00:00",
+   "action": "WAIT",
+   "price": 0.0006513,
+   "entry": 0.000662210992992468,
+   "stop": 0.0005628793440435977,
+   "score": 54.0,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 47,
- "last_run": "2026-12-05T22:21:41.679604+00:00",
+ "runs": 48,
+ "last_run": "2026-12-06T04:00:12.751468+00:00",
  "last_log": [
-  "$Jellykit: entry 0.000232784 never reached, order expired",
-  "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
+  "$mihao (score 58): WAIT, buy if it reaches 0.00274137 within 24h, stop 0.00233017",
+  "$CLAUDIA (score 55): BUY NOW, buy at the scan price, stop 0.0093585",
+  "$QI (score 54): WAIT, buy if it reaches 0.000662211 within 24h, stop 0.000562879"
  ]
 }
