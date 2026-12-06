@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 335.7761226142099,
- "next_id": 61,
+ "cash": 320.09738151181193,
+ "next_id": 62,
  "positions": [
   {
    "id": 1,
@@ -1291,10 +1291,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 51.63,
+   "value_usd": 52.52,
    "filled_ts": "2026-12-05T07:15:00+00:00",
    "journal_id": 51,
-   "last_price": 0.020612136388366415,
+   "last_price": 0.020967287778576253,
    "event": "NONE"
   },
   {
@@ -1336,10 +1336,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 49.82,
+   "value_usd": 52.01,
    "filled_ts": "2026-12-06T07:15:00+00:00",
    "journal_id": 53,
-   "last_price": 0.0028427452535653703,
+   "last_price": 0.002968000094315482,
    "event": "NONE"
   },
   {
@@ -1357,10 +1357,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 48.03,
+   "value_usd": 44.43,
    "filled_ts": "2026-12-06T04:15:00+00:00",
    "journal_id": 54,
-   "last_price": 0.011007442756543842,
+   "last_price": 0.010182244913487598,
    "event": "NONE"
   },
   {
@@ -1401,17 +1401,39 @@
    "score": 58.6,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "closed",
+   "value_usd": 34.32,
+   "filled_ts": "2026-12-06T14:00:00+00:00",
+   "journal_id": 56,
+   "last_price": 0.0002278830057211694,
+   "event": "STOP",
+   "closed_ts": "2026-12-06T21:56:13.449226+00:00",
+   "ret": -0.28555746784583547,
+   "ret_net": -0.3135748220479596
+  },
+  {
+   "id": 61,
+   "symbol": "qrBTC",
+   "contract": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+   "pool": "5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
+   "chain": "solana",
+   "scan_ts": "2026-12-06T21:56:13.449226+00:00",
+   "action": "WAIT",
+   "price": 0.000694,
+   "entry": 0.0009512771975944323,
+   "stop": 0.000618330178436381,
+   "score": 67.0,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 49,
- "last_run": "2026-12-06T13:39:06.010588+00:00",
+ "runs": 50,
+ "last_run": "2026-12-06T21:56:13.449226+00:00",
  "last_log": [
-  "$mihao: bought $50 at 0.00274137",
-  "$CLAUDIA: bought $50 at 0.01101",
-  "$QI: bought $50 at 0.000662211",
-  "$QI: closed (stopped out), -18% after costs, $-9.17",
-  "$FOLD (score 59): WAIT, buy if it reaches 0.000228582 within 24h, stop 0.000163309"
+  "$FOLD: bought $50 at 0.000228582",
+  "$FOLD: closed (stopped out), -31% after costs, $-15.68",
+  "$qrBTC (score 67): WAIT, buy if it reaches 0.000951277 within 24h, stop 0.00061833"
  ]
 }
