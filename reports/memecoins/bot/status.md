@@ -1,8 +1,8 @@
-# Paper Bot: 2026-12-07 03:34 UTC
+# Paper Bot: 2026-12-07 15:38 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $517.95** (-48.2% vs the $1,000 start). Cash $320.10, 3 open, 1 pending, 53 closed. Runs: 51.
+**Equity: $520.24** (-48.0% vs the $1,000 start). Cash $320.10, 3 open, 1 pending, 53 closed. Runs: 52.
 
 Phase 1 progress: 53/50 closed trades (3 open)  
 Win rate: 8% (4 wins, 49 losses)  
@@ -15,9 +15,9 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 55 | $TROLL | 0.0191783 | 0.0204578 | $51.24 | +2% | 0.0163015 | 2026-12-05T07:15 |
-| 57 | $mihao | 0.00274137 | 0.00294315 | $51.58 | +3% | 0.00233017 | 2026-12-06T07:15 |
-| 58 | $CLAUDIA | 0.01101 | 0.0103211 | $45.03 | -10% | 0.0093585 | 2026-12-06T04:15 |
+| 55 | $TROLL | 0.0191783 | 0.0203663 | $51.02 | +2% | 0.0163015 | 2026-12-05T07:15 |
+| 57 | $mihao | 0.00274137 | 0.00291032 | $51.00 | +2% | 0.00233017 | 2026-12-06T07:15 |
+| 58 | $CLAUDIA | 0.01101 | 0.0110275 | $48.12 | -4% | 0.0093585 | 2026-12-06T04:15 |
 
 ## Waiting for entry
 
