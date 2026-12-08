@@ -1339,10 +1339,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 59.9,
+   "value_usd": 55.28,
    "filled_ts": "2026-12-06T07:15:00+00:00",
    "journal_id": 53,
-   "last_price": 0.003418425193543281,
+   "last_price": 0.003154695034287556,
    "event": "NONE"
   },
   {
@@ -1360,10 +1360,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 52.79,
+   "value_usd": 56.4,
    "filled_ts": "2026-12-06T04:15:00+00:00",
    "journal_id": 54,
-   "last_price": 0.012099907589873738,
+   "last_price": 0.012925208264635252,
    "event": "NONE"
   },
   {
@@ -1446,8 +1446,12 @@
    "score": 64.5,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 49.85,
+   "filled_ts": "2026-12-08T08:45:00+00:00",
+   "journal_id": 57,
+   "last_price": 0.019234026620843867,
+   "event": "NONE"
   },
   {
    "id": 63,
@@ -1467,12 +1471,9 @@
    "value_usd": 50.0
   }
  ],
- "runs": 53,
- "last_run": "2026-12-08T05:07:58.199621+00:00",
+ "runs": 54,
+ "last_run": "2026-12-08T16:51:13.125095+00:00",
  "last_log": [
-  "$TROLL: closed (72h time limit), -1% after costs, $-0.48",
-  "$qrBTC: entry 0.000951277 never reached, order expired",
-  "$CATE (score 65): WAIT, buy if it reaches 0.0185369 within 24h, stop 0.0157563",
-  "$FIONA (score 58): WAIT, buy if it reaches 0.000240227 within 24h, stop 0.000194521"
+  "$CATE: bought $50 at 0.0185369"
  ]
 }
