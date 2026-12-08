@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 320.09738151181193,
- "next_id": 62,
+ "cash": 319.6210842507358,
+ "next_id": 64,
  "positions": [
   {
    "id": 1,
@@ -1290,12 +1290,15 @@
    "score": 52.5,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 51.02,
+   "status": "closed",
+   "value_usd": 49.52,
    "filled_ts": "2026-12-05T07:15:00+00:00",
    "journal_id": 51,
-   "last_price": 0.020366341470199237,
-   "event": "NONE"
+   "last_price": 0.01977090915471241,
+   "event": "NONE",
+   "closed_ts": "2026-12-08T05:07:58.199621+00:00",
+   "ret": 0.030901567218415638,
+   "ret_net": -0.00952594522152217
   },
   {
    "id": 56,
@@ -1336,10 +1339,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 51.0,
+   "value_usd": 59.9,
    "filled_ts": "2026-12-06T07:15:00+00:00",
    "journal_id": 53,
-   "last_price": 0.002910315657614832,
+   "last_price": 0.003418425193543281,
    "event": "NONE"
   },
   {
@@ -1357,10 +1360,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 48.12,
+   "value_usd": 52.79,
    "filled_ts": "2026-12-06T04:15:00+00:00",
    "journal_id": 54,
-   "last_price": 0.011027483608317826,
+   "last_price": 0.012099907589873738,
    "event": "NONE"
   },
   {
@@ -1425,11 +1428,51 @@
    "score": 67.0,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "expired",
+   "value_usd": 50.0,
+   "closed_ts": "2026-12-08T05:07:58.199621+00:00"
+  },
+  {
+   "id": 62,
+   "symbol": "CATE",
+   "contract": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+   "pool": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+   "chain": "solana",
+   "scan_ts": "2026-12-08T05:07:58.199621+00:00",
+   "action": "WAIT",
+   "price": 0.01904,
+   "entry": 0.018536873373020037,
+   "stop": 0.015756342367067033,
+   "score": 64.5,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 63,
+   "symbol": "FIONA",
+   "contract": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "chain": "solana",
+   "scan_ts": "2026-12-08T05:07:58.199621+00:00",
+   "action": "WAIT",
+   "price": 0.0002093,
+   "entry": 0.00024022680323917115,
+   "stop": 0.00019452119100024973,
+   "score": 57.9,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 52,
- "last_run": "2026-12-07T15:38:37.664281+00:00",
- "last_log": []
+ "runs": 53,
+ "last_run": "2026-12-08T05:07:58.199621+00:00",
+ "last_log": [
+  "$TROLL: closed (72h time limit), -1% after costs, $-0.48",
+  "$qrBTC: entry 0.000951277 never reached, order expired",
+  "$CATE (score 65): WAIT, buy if it reaches 0.0185369 within 24h, stop 0.0157563",
+  "$FIONA (score 58): WAIT, buy if it reaches 0.000240227 within 24h, stop 0.000194521"
+ ]
 }
