@@ -1339,10 +1339,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 55.28,
+   "value_usd": 51.79,
    "filled_ts": "2026-12-06T07:15:00+00:00",
    "journal_id": 53,
-   "last_price": 0.003154695034287556,
+   "last_price": 0.0029551557231260097,
    "event": "NONE"
   },
   {
@@ -1360,10 +1360,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 56.4,
+   "value_usd": 61.73,
    "filled_ts": "2026-12-06T04:15:00+00:00",
    "journal_id": 54,
-   "last_price": 0.012925208264635252,
+   "last_price": 0.014147867783719237,
    "event": "NONE"
   },
   {
@@ -1447,10 +1447,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 49.85,
+   "value_usd": 49.71,
    "filled_ts": "2026-12-08T08:45:00+00:00",
    "journal_id": 57,
-   "last_price": 0.019234026620843867,
+   "last_price": 0.019179870037499373,
    "event": "NONE"
   },
   {
@@ -1467,13 +1467,17 @@
    "score": 57.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 40.3,
+   "filled_ts": "2026-12-08T17:45:00+00:00",
+   "journal_id": 58,
+   "last_price": 0.00020153919803202642,
+   "event": "NONE"
   }
  ],
- "runs": 54,
- "last_run": "2026-12-08T16:51:13.125095+00:00",
+ "runs": 55,
+ "last_run": "2026-12-09T02:43:06.628248+00:00",
  "last_log": [
-  "$CATE: bought $50 at 0.0185369"
+  "$FIONA: bought $50 at 0.000240227"
  ]
 }
