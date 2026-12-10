@@ -57,3 +57,6 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 56,CLOSED,FOLD,E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump,2026-12-06,0.0002285819937,50.00,218739.8893,218739.8893,34.32,2026-12-06,0.0001569044357,-15.68,-31.4,no,yes,"paper bot, WAIT, score 59 | paper bot exit: STOP"
 57,OPEN,CATE,Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump,2026-12-08,0.01853687337,50.00,2697.326512,0,0,,,,,no,yes,"paper bot, WAIT, score 64"
 58,CLOSED,FIONA,B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump,2026-12-08,0.0002402268032,50.00,208136.6414,208136.6414,38.90,2026-12-09,0.000186892909,-11.10,-22.2,no,yes,"paper bot, WAIT, score 58 | paper bot exit: STOP"
+59,OPEN,CHOMIK,EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM,2026-12-09,0.0001461280274,50.00,342165.7082,0,0,,,,,no,yes,"paper bot, WAIT, score 77"
+60,OPEN,LC,43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump,2026-12-09,0.001139,50.00,43898.15628,0,0,,,,,no,yes,"paper bot, BUY NOW, score 71"
+61,OPEN,BUTTCOIN,Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump,2026-12-09,0.005204,50.00,9607.993851,0,0,,,,,no,yes,"paper bot, BUY NOW, score 64"

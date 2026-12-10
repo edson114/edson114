@@ -1,29 +1,24 @@
-# Paper Bot: 2026-12-09 16:58 UTC
+# Paper Bot: 2026-12-10 06:56 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $528.39** (-47.2% vs the $1,000 start). Cash $323.58, 1 open, 3 pending, 57 closed. Runs: 56.
+**Equity: $532.26** (-46.8% vs the $1,000 start). Cash $323.58, 4 open, 0 pending, 57 closed. Runs: 57.
 
-Phase 1 progress: 57/50 closed trades (1 open)  
+Phase 1 progress: 57/50 closed trades (4 open)  
 Win rate: 11% (6 wins, 51 losses)  
 Average win: +34.7%   Average loss: -22.7%  
 Expectancy: -16.7% per trade  
-Total P&L: $-476.45   Today: $+3.96  
+Total P&L: $-476.45   Today: $+0.00  
 Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Open
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 62 | $CATE | 0.0185369 | 0.021148 | $54.81 | +10% | 0.0157563 | 2026-12-08T08:45 |
-
-## Waiting for entry
-
-| # | Coin | Score | Entry | Stop | Expires |
-|---|---|---|---|---|---|
-| 64 | $chomik | 77 | 0.000146128 | 0.000103004 | 12-10 16:58 |
-| 65 | $LC | 71 | 0.001139 | 0.000931567 | 12-10 16:58 |
-| 66 | $Buttcoin | 64 | 0.005204 | 0.0044234 | 12-10 16:58 |
+| 62 | $CATE | 0.0185369 | 0.0201209 | $52.14 | +4% | 0.0157563 | 2026-12-08T08:45 |
+| 64 | $chomik | 0.000146128 | 0.00018585 | $61.10 | +22% | 0.000103004 | 2026-12-09T19:15 |
+| 65 | $LC | 0.001139 | 0.00109136 | $46.03 | -8% | 0.000931567 | 2026-12-09T17:00 |
+| 66 | $Buttcoin | 0.005204 | 0.00535278 | $49.41 | -1% | 0.0044234 | 2026-12-09T17:00 |
 
 ## Last closed
 
@@ -42,9 +37,6 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Last run
 
-- $mihao: closed (72h time limit), +2% after costs, $+1.03
-- $CLAUDIA: closed (72h time limit), +28% after costs, $+14.03
-- $FIONA: closed (stopped out), -22% after costs, $-11.10
-- $chomik (score 77): WAIT, buy if it reaches 0.000146128 within 24h, stop 0.000103004
-- $LC (score 71): BUY NOW, buy at the scan price, stop 0.000931567
-- $Buttcoin (score 64): BUY NOW, buy at the scan price, stop 0.0044234
+- $chomik: bought $50 at 0.000146128
+- $LC: bought $50 at 0.001139
+- $Buttcoin: bought $50 at 0.005204
