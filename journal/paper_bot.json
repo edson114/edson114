@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 312.87194866092364,
- "next_id": 68,
+ "cash": 293.80513443654934,
+ "next_id": 70,
  "positions": [
   {
    "id": 1,
@@ -1452,12 +1452,15 @@
    "score": 64.5,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 48.02,
+   "status": "closed",
+   "value_usd": 49.71,
    "filled_ts": "2026-12-08T08:45:00+00:00",
    "journal_id": 57,
-   "last_price": 0.018530865548129417,
-   "event": "NONE"
+   "last_price": 0.019180689057043857,
+   "event": "NONE",
+   "closed_ts": "2026-12-11T16:30:44.084627+00:00",
+   "ret": 0.034731622268126205,
+   "ret_net": -0.005846088409055206
   },
   {
    "id": 63,
@@ -1498,10 +1501,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 54.61,
+   "value_usd": 72.28,
    "filled_ts": "2026-12-09T19:15:00+00:00",
    "journal_id": 59,
-   "last_price": 0.00016610882553859833,
+   "last_price": 0.0002198726928395098,
    "event": "NONE"
   },
   {
@@ -1543,10 +1546,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 46.6,
+   "value_usd": 42.47,
    "filled_ts": "2026-12-09T17:00:00+00:00",
    "journal_id": 61,
-   "last_price": 0.005048504756355692,
+   "last_price": 0.00460072634058326,
    "event": "NONE"
   },
   {
@@ -1563,14 +1566,58 @@
    "score": 56.5,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "closed",
+   "value_usd": 31.23,
+   "filled_ts": "2026-12-11T00:30:00+00:00",
+   "journal_id": 62,
+   "last_price": 0.0008058491862009217,
+   "event": "STOP",
+   "closed_ts": "2026-12-11T16:30:44.084627+00:00",
+   "ret": -0.35,
+   "ret_net": -0.37549019607843137
+  },
+  {
+   "id": 68,
+   "symbol": "PENGUIN",
+   "contract": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+   "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+   "chain": "solana",
+   "scan_ts": "2026-12-11T16:30:44.084627+00:00",
+   "action": "WAIT",
+   "price": 0.0008074,
+   "entry": 0.0007256756317509738,
+   "stop": 0.0005546188176279327,
+   "score": 69.0,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 69,
+   "symbol": "mihao",
+   "contract": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "pool": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "chain": "solana",
+   "scan_ts": "2026-12-11T16:30:44.084627+00:00",
+   "action": "WAIT",
+   "price": 0.002719,
+   "entry": 0.002622919637129551,
+   "stop": 0.0022294816915601184,
+   "score": 51.0,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 58,
- "last_run": "2026-12-11T00:18:44.065166+00:00",
+ "runs": 59,
+ "last_run": "2026-12-11T16:30:44.084627+00:00",
  "last_log": [
-  "$LC: closed (stopped out), -21% after costs, $-10.71",
-  "$TWO (score 57): WAIT, buy if it reaches 0.0017358 within 24h, stop 0.00112827"
+  "$CATE: closed (72h time limit), -1% after costs, $-0.29",
+  "$TWO: bought $50 at 0.0017358",
+  "$TWO: closed (stopped out), -38% after costs, $-18.77",
+  "$PENGUIN (score 69): WAIT, buy if it reaches 0.000725676 within 24h, stop 0.000554619",
+  "$mihao (score 51): WAIT, buy if it reaches 0.00262292 within 24h, stop 0.00222948"
  ]
 }
