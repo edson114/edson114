@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 314.8941006161879,
- "next_id": 74,
+ "cash": 297.8383759041364,
+ "next_id": 77,
  "positions": [
   {
    "id": 1,
@@ -1621,10 +1621,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 67.45,
+   "value_usd": 59.33,
    "filled_ts": "2026-12-11T21:00:00+00:00",
    "journal_id": 64,
-   "last_price": 0.003682987701450716,
+   "last_price": 0.0032393845633026095,
    "event": "NONE"
   },
   {
@@ -1641,8 +1641,15 @@
    "score": 69.7,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 31.23,
+   "filled_ts": "2026-12-13T03:15:00+00:00",
+   "journal_id": 66,
+   "last_price": 0.00014255948842493938,
+   "event": "STOP",
+   "closed_ts": "2026-12-13T14:34:09.082864+00:00",
+   "ret": -0.35,
+   "ret_net": -0.37549019607843137
   },
   {
    "id": 71,
@@ -1682,8 +1689,15 @@
    "score": 66.3,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 38.07,
+   "filled_ts": "2026-12-13T01:30:00+00:00",
+   "journal_id": 67,
+   "last_price": 0.000266540850369359,
+   "event": "STOP",
+   "closed_ts": "2026-12-13T14:34:09.082864+00:00",
+   "ret": -0.20758855523046038,
+   "ret_net": -0.23866351384887374
   },
   {
    "id": 73,
@@ -1699,17 +1713,79 @@
    "score": 61.7,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "closed",
+   "value_usd": 63.65,
+   "filled_ts": "2026-12-13T01:30:00+00:00",
+   "journal_id": 68,
+   "last_price": 1.1494039544542438e-06,
+   "event": "TARGET",
+   "closed_ts": "2026-12-13T14:34:09.082864+00:00",
+   "ret": 0.32499999999999996,
+   "ret_net": 0.27303921568627443
+  },
+  {
+   "id": 74,
+   "symbol": "TWO",
+   "contract": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "chain": "solana",
+   "scan_ts": "2026-12-13T14:34:09.082864+00:00",
+   "action": "WAIT",
+   "price": 0.001224,
+   "entry": 0.0012647142631224428,
+   "stop": 0.0010750071236540763,
+   "score": 38.7,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 75,
+   "symbol": "BEAT",
+   "contract": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+   "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+   "chain": "solana",
+   "scan_ts": "2026-12-13T14:34:09.082864+00:00",
+   "action": "WAIT",
+   "price": 0.001206,
+   "entry": 0.0013613878626089094,
+   "stop": 0.0008849021106957911,
+   "score": 34.7,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 76,
+   "symbol": "PENGUIN",
+   "contract": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+   "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+   "chain": "solana",
+   "scan_ts": "2026-12-13T14:34:09.082864+00:00",
+   "action": "BUY NOW",
+   "price": 0.001315,
+   "entry": 0.001315,
+   "stop": 0.0009252511177933597,
+   "score": 59.6,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 61,
- "last_run": "2026-12-13T01:16:33.727140+00:00",
+ "runs": 62,
+ "last_run": "2026-12-13T14:34:09.082864+00:00",
  "last_log": [
-  "$chomik: closed (took profits), +117% after costs, $+58.44",
-  "$Punch: bought $50 at 0.00280185",
-  "$Punch: closed (stopped out), -30% after costs, $-14.90",
-  "$Poppy (score 66): BUY NOW, buy at the scan price, stop 0.000211574",
-  "$BEATCAT (score 62): BUY NOW, buy at the scan price, stop 0.00039936"
+  "$hacked: bought $50 at 0.000240314",
+  "$hacked: closed (stopped out), -38% after costs, $-18.77",
+  "$Poppy: bought $50 at 0.000267",
+  "$Poppy: closed (stopped out), -24% after costs, $-11.93",
+  "$BEATCAT: bought $50 at 0.0006144",
+  "$BEATCAT: closed (took profits), +27% after costs, $+13.65",
+  "$TWO (score 39): WAIT, buy if it reaches 0.00126471 within 24h, stop 0.00107501",
+  "$BEAT (score 35): WAIT, buy if it reaches 0.00136139 within 24h, stop 0.000884902",
+  "$PENGUIN (score 60): BUY NOW, buy at the scan price, stop 0.000925251"
  ]
 }
