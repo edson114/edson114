@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 297.8383759041364,
- "next_id": 77,
+ "cash": 288.6717092374697,
+ "next_id": 78,
  "positions": [
   {
    "id": 1,
@@ -1621,10 +1621,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 59.33,
+   "value_usd": 56.76,
    "filled_ts": "2026-12-11T21:00:00+00:00",
    "journal_id": 64,
-   "last_price": 0.0032393845633026095,
+   "last_price": 0.003099308913107945,
    "event": "NONE"
   },
   {
@@ -1737,8 +1737,15 @@
    "score": 38.7,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 40.83,
+   "filled_ts": "2026-12-13T19:45:00+00:00",
+   "journal_id": 69,
+   "last_price": 0.0019508264496635656,
+   "event": "STOP",
+   "closed_ts": "2026-12-14T05:43:52.186405+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
   },
   {
    "id": 75,
@@ -1771,21 +1778,37 @@
    "score": 59.6,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "open",
+   "value_usd": 53.74,
+   "filled_ts": "2026-12-13T14:45:00+00:00",
+   "journal_id": 70,
+   "last_price": 0.0014710893816517968,
+   "event": "NONE"
+  },
+  {
+   "id": 77,
+   "symbol": "AgenC",
+   "contract": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "chain": "solana",
+   "scan_ts": "2026-12-14T05:43:52.186405+00:00",
+   "action": "BUY NOW",
+   "price": 0.002615,
+   "entry": 0.002615,
+   "stop": 0.0021722122968032918,
+   "score": 66.0,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 62,
- "last_run": "2026-12-13T14:34:09.082864+00:00",
+ "runs": 63,
+ "last_run": "2026-12-14T05:43:52.186405+00:00",
  "last_log": [
-  "$hacked: bought $50 at 0.000240314",
-  "$hacked: closed (stopped out), -38% after costs, $-18.77",
-  "$Poppy: bought $50 at 0.000267",
-  "$Poppy: closed (stopped out), -24% after costs, $-11.93",
-  "$BEATCAT: bought $50 at 0.0006144",
-  "$BEATCAT: closed (took profits), +27% after costs, $+13.65",
-  "$TWO (score 39): WAIT, buy if it reaches 0.00126471 within 24h, stop 0.00107501",
-  "$BEAT (score 35): WAIT, buy if it reaches 0.00136139 within 24h, stop 0.000884902",
-  "$PENGUIN (score 60): BUY NOW, buy at the scan price, stop 0.000925251"
+  "$TWO: bought $50 at 0.00126471",
+  "$TWO: closed (stopped out), -18% after costs, $-9.17",
+  "$PENGUIN: bought $50 at 0.001315",
+  "$AgenC (score 66): BUY NOW, buy at the scan price, stop 0.00217221"
  ]
 }
