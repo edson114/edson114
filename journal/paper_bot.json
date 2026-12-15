@@ -1,7 +1,7 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 264.530942727636,
+ "cash": 339.3396485390201,
  "next_id": 82,
  "positions": [
   {
@@ -1830,8 +1830,15 @@
    "score": 63.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 36.54,
+   "filled_ts": "2026-12-15T02:30:00+00:00",
+   "journal_id": 72,
+   "last_price": 0.0001701242470401724,
+   "event": "STOP",
+   "closed_ts": "2026-12-15T21:48:59.744772+00:00",
+   "ret": -0.23943646271236985,
+   "ret_net": -0.26926248378247297
   },
   {
    "id": 79,
@@ -1847,8 +1854,12 @@
    "score": 57.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 53.95,
+   "filled_ts": "2026-12-15T11:15:00+00:00",
+   "journal_id": 73,
+   "last_price": 0.001512134316237363,
+   "event": "NONE"
   },
   {
    "id": 80,
@@ -1864,8 +1875,12 @@
    "score": 52.2,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 91.93,
+   "filled_ts": "2026-12-15T02:45:00+00:00",
+   "journal_id": 74,
+   "last_price": 0.0004309710600139458,
+   "event": "TARGET"
   },
   {
    "id": 81,
@@ -1881,21 +1896,26 @@
    "score": 48.7,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 38.27,
+   "filled_ts": "2026-12-15T02:15:00+00:00",
+   "journal_id": 75,
+   "last_price": 0.0002489371948295956,
+   "event": "STOP",
+   "closed_ts": "2026-12-15T21:48:59.744772+00:00",
+   "ret": -0.20332108978534957,
+   "ret_net": -0.23456339998984566
   }
  ],
- "runs": 64,
- "last_run": "2026-12-15T02:04:37.193367+00:00",
+ "runs": 65,
+ "last_run": "2026-12-15T21:48:59.744772+00:00",
  "last_log": [
-  "$mihao: closed (72h time limit), +4% after costs, $+2.15",
-  "$BEAT: entry 0.00136139 never reached, order expired",
-  "$PENGUIN: closed (stopped out), -32% after costs, $-16.20",
-  "$AgenC: bought $50 at 0.002615",
-  "$AgenC: closed (stopped out), -20% after costs, $-10.10",
-  "$Poppy (score 64): WAIT, buy if it reaches 0.000221675 within 24h, stop 0.000168598",
-  "$FLOAT (score 58): WAIT, buy if it reaches 0.00134641 within 24h, stop 0.00100423",
-  "$NOVA (score 52): WAIT, buy if it reaches 0.000235826 within 24h, stop 0.000157226",
-  "$CLANKER (score 49): WAIT, buy if it reaches 0.000302694 within 24h, stop 0.00024115"
+  "$Poppy: bought $50 at 0.000221675",
+  "$Poppy: closed (stopped out), -27% after costs, $-13.46",
+  "$FLOAT: bought $50 at 0.00134641",
+  "$NOVA: bought $50 at 0.000235826",
+  "$CLANKER: bought $50 at 0.000302694",
+  "$CLANKER: closed (stopped out), -23% after costs, $-11.73",
+  "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
  ]
 }
