@@ -74,3 +74,4 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 73,OPEN,FLOAT,Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr,2026-12-15,0.001346411326,50.00,37135.75416,0,0,,,,,no,yes,"paper bot, WAIT, score 58"
 74,OPEN,NOVA,AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump,2026-12-15,0.0002358263035,50.00,212020.4543,0,0,,,,,no,yes,"paper bot, WAIT, score 52"
 75,CLOSED,CLANKER,jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY,2026-12-15,0.0003026943408,50.00,165183.1345,165183.1345,38.27,2026-12-15,0.000231693327,-11.73,-23.5,no,yes,"paper bot, WAIT, score 49 | paper bot exit: STOP"
+76,CLOSED,UNCLEMILO,jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump,2026-12-16,0.0004541258637,50.00,110101.6348,110101.6348,40.83,2026-12-16,0.0003708694554,-9.17,-18.3,no,yes,"paper bot, WAIT, score 77 | paper bot exit: STOP"
