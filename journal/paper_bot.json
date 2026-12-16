@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 339.3396485390201,
- "next_id": 82,
+ "cash": 239.33964853902012,
+ "next_id": 84,
  "positions": [
   {
    "id": 1,
@@ -1855,10 +1855,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 53.95,
+   "value_usd": 53.06,
    "filled_ts": "2026-12-15T11:15:00+00:00",
    "journal_id": 73,
-   "last_price": 0.001512134316237363,
+   "last_price": 0.0014872182673710478,
    "event": "NONE"
   },
   {
@@ -1876,10 +1876,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 91.93,
+   "value_usd": 87.83,
    "filled_ts": "2026-12-15T02:45:00+00:00",
    "journal_id": 74,
-   "last_price": 0.0004309710600139458,
+   "last_price": 0.00039068049405669244,
    "event": "TARGET"
   },
   {
@@ -1905,17 +1905,46 @@
    "closed_ts": "2026-12-15T21:48:59.744772+00:00",
    "ret": -0.20332108978534957,
    "ret_net": -0.23456339998984566
+  },
+  {
+   "id": 82,
+   "symbol": "UNCLEMILO",
+   "contract": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+   "pool": "89zSMF6k8jjTw1HVqpdQ38SSDzFwTgQRuD7kJh9PkR4w",
+   "chain": "solana",
+   "scan_ts": "2026-12-16T09:52:39.863874+00:00",
+   "action": "WAIT",
+   "price": 0.0004496,
+   "entry": 0.00045412586370937154,
+   "stop": 0.0003860069841529658,
+   "score": 77.4,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 83,
+   "symbol": "AgenC",
+   "contract": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "chain": "solana",
+   "scan_ts": "2026-12-16T09:52:39.863874+00:00",
+   "action": "WAIT",
+   "price": 0.003523,
+   "entry": 0.003312806238954431,
+   "stop": 0.0028158853031112663,
+   "score": 69.4,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 65,
- "last_run": "2026-12-15T21:48:59.744772+00:00",
+ "runs": 66,
+ "last_run": "2026-12-16T09:52:39.863874+00:00",
  "last_log": [
-  "$Poppy: bought $50 at 0.000221675",
-  "$Poppy: closed (stopped out), -27% after costs, $-13.46",
-  "$FLOAT: bought $50 at 0.00134641",
-  "$NOVA: bought $50 at 0.000235826",
-  "$CLANKER: bought $50 at 0.000302694",
-  "$CLANKER: closed (stopped out), -23% after costs, $-11.73",
-  "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
+  "$UNCLEMILO (score 77): WAIT, buy if it reaches 0.000454126 within 24h, stop 0.000386007",
+  "$AgenC (score 69): WAIT, buy if it reaches 0.00331281 within 24h, stop 0.00281589"
  ]
 }
