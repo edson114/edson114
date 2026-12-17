@@ -2,7 +2,7 @@
  "version": 1,
  "starting_cash": 1000.0,
  "cash": 202.22256626465764,
- "next_id": 87,
+ "next_id": 88,
  "positions": [
   {
    "id": 1,
@@ -1855,10 +1855,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 44.81,
+   "value_usd": 42.63,
    "filled_ts": "2026-12-15T11:15:00+00:00",
    "journal_id": 73,
-   "last_price": 0.0012558974006397093,
+   "last_price": 0.0011947639802159602,
    "event": "NONE"
   },
   {
@@ -1876,10 +1876,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 77.57,
+   "value_usd": 72.31,
    "filled_ts": "2026-12-15T02:45:00+00:00",
    "journal_id": 74,
-   "last_price": 0.0002899425496215316,
+   "last_price": 0.0002383228645420137,
    "event": "TARGET"
   },
   {
@@ -1944,8 +1944,9 @@
    "score": 69.4,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "expired",
+   "value_usd": 50.0,
+   "closed_ts": "2026-12-17T15:52:18.808954+00:00"
   },
   {
    "id": 84,
@@ -2011,13 +2012,29 @@
    "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
+  },
+  {
+   "id": 87,
+   "symbol": "Punch",
+   "contract": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "chain": "solana",
+   "scan_ts": "2026-12-17T15:52:18.808954+00:00",
+   "action": "WAIT",
+   "price": 0.0008865,
+   "entry": 0.0009417195261688765,
+   "stop": 0.000800461597243545,
+   "score": 71.8,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 69,
- "last_run": "2026-12-17T08:34:07.256037+00:00",
+ "runs": 70,
+ "last_run": "2026-12-17T15:52:18.808954+00:00",
  "last_log": [
-  "$AgenTWO: bought $50 at 0.0003263",
-  "$AgenTWO: closed (stopped out), -18% after costs, $-9.18",
-  "$PINO (score 63): WAIT, buy if it reaches 0.00312006 within 24h, stop 0.00254611"
+  "$AgenC: entry 0.00331281 never reached, order expired",
+  "$Punch (score 72): WAIT, buy if it reaches 0.00094172 within 24h, stop 0.000800462"
  ]
 }
