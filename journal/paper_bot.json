@@ -1855,10 +1855,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 42.63,
+   "value_usd": 46.14,
    "filled_ts": "2026-12-15T11:15:00+00:00",
    "journal_id": 73,
-   "last_price": 0.0011947639802159602,
+   "last_price": 0.0012932733224515522,
    "event": "NONE"
   },
   {
@@ -1876,10 +1876,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 72.31,
+   "value_usd": 76.94,
    "filled_ts": "2026-12-15T02:45:00+00:00",
    "journal_id": 74,
-   "last_price": 0.0002383228645420137,
+   "last_price": 0.00028371952096914975,
    "event": "TARGET"
   },
   {
@@ -2027,14 +2027,17 @@
    "score": 71.8,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 43.65,
+   "filled_ts": "2026-12-17T18:45:00+00:00",
+   "journal_id": 79,
+   "last_price": 0.0008556165129160822,
+   "event": "NONE"
   }
  ],
- "runs": 70,
- "last_run": "2026-12-17T15:52:18.808954+00:00",
+ "runs": 71,
+ "last_run": "2026-12-17T20:37:34.347285+00:00",
  "last_log": [
-  "$AgenC: entry 0.00331281 never reached, order expired",
-  "$Punch (score 72): WAIT, buy if it reaches 0.00094172 within 24h, stop 0.000800462"
+  "$Punch: bought $50 at 0.00094172"
  ]
 }
