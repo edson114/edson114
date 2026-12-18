@@ -1,34 +1,35 @@
-# Paper Bot: 2026-12-17 20:37 UTC
+# Paper Bot: 2026-12-18 00:45 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $418.95** (-58.1% vs the $1,000 start). Cash $202.22, 3 open, 1 pending, 76 closed. Runs: 71.
+**Equity: $416.22** (-58.4% vs the $1,000 start). Cash $193.06, 2 open, 2 pending, 77 closed. Runs: 72.
 
-Phase 1 progress: 76/50 closed trades (3 open)  
-Win rate: 12% (9 wins, 67 losses)  
+Phase 1 progress: 77/50 closed trades (2 open)  
+Win rate: 12% (9 wins, 68 losses)  
 Average win: +39.6%   Average loss: -23.1%  
 Expectancy: -15.7% per trade  
-Total P&L: $-597.81   Today: $-27.95  
+Total P&L: $-606.98   Today: $-9.17  
 Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Open
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 79 | $FLOAT | 0.00134641 | 0.00129327 | $46.14 | -8% | 0.00100423 | 2026-12-15T11:15 |
-| 80 | $NOVA | 0.000235826 | 0.00028372 | $76.94 | +54% | 0.000157226 | 2026-12-15T02:45 |
-| 87 | $Punch | 0.00094172 | 0.000855617 | $43.65 | -13% | 0.000800462 | 2026-12-17T18:45 |
+| 79 | $FLOAT | 0.00134641 | 0.00117903 | $42.07 | -16% | 0.00100423 | 2026-12-15T11:15 |
+| 80 | $NOVA | 0.000235826 | 0.000324498 | $81.09 | +62% | 0.000157226 | 2026-12-15T02:45 |
 
 ## Waiting for entry
 
 | # | Coin | Score | Entry | Stop | Expires |
 |---|---|---|---|---|---|
 | 86 | $PINO | 63 | 0.00312006 | 0.00254611 | 12-18 08:34 |
+| 88 | $CLAUDIA | 53 | 0.0127254 | 0.0108165 | 12-19 00:45 |
 
 ## Last closed
 
 | # | Coin | Result | After costs | P&L | Closed |
 |---|---|---|---|---|---|
+| 87 | $Punch | STOP | -18% | $-9.17 | 2026-12-18T00:45 |
 | 85 | $AgenTWO | STOP | -18% | $-9.18 | 2026-12-17T08:34 |
 | 84 | $ULTIMA | STOP | -38% | $-18.77 | 2026-12-17T01:27 |
 | 82 | $UNCLEMILO | STOP | -18% | $-9.17 | 2026-12-16T19:57 |
@@ -38,8 +39,8 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 | 76 | $PENGUIN | STOP | -32% | $-16.20 | 2026-12-15T02:04 |
 | 77 | $AgenC | STOP | -20% | $-10.10 | 2026-12-15T02:04 |
 | 74 | $TWO | STOP | -18% | $-9.17 | 2026-12-14T05:43 |
-| 70 | $hacked | STOP | -38% | $-18.77 | 2026-12-13T14:34 |
 
 ## Last run
 
-- $Punch: bought $50 at 0.00094172
+- $Punch: closed (stopped out), -18% after costs, $-9.17
+- $CLAUDIA (score 53): WAIT, buy if it reaches 0.0127254 within 24h, stop 0.0108165
