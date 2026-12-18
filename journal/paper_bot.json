@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 193.055899597991,
- "next_id": 89,
+ "cash": 218.54692766461642,
+ "next_id": 91,
  "positions": [
   {
    "id": 1,
@@ -1854,12 +1854,15 @@
    "score": 57.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 42.07,
+   "status": "closed",
+   "value_usd": 41.98,
    "filled_ts": "2026-12-15T11:15:00+00:00",
    "journal_id": 73,
-   "last_price": 0.0011790299823771272,
-   "event": "NONE"
+   "last_price": 0.0011765189482768254,
+   "event": "NONE",
+   "closed_ts": "2026-12-18T06:43:32.836276+00:00",
+   "ret": -0.12618163154348838,
+   "ret_net": -0.16044901854178306
   },
   {
    "id": 80,
@@ -1875,12 +1878,15 @@
    "score": 52.2,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 81.09,
+   "status": "closed",
+   "value_usd": 83.51,
    "filled_ts": "2026-12-15T02:45:00+00:00",
    "journal_id": 74,
-   "last_price": 0.0003244977621581895,
-   "event": "TARGET"
+   "last_price": 0.0003482889662914925,
+   "event": "TARGET",
+   "closed_ts": "2026-12-18T06:43:32.836276+00:00",
+   "ret": 0.7384438484405895,
+   "ret_net": 0.6702695798742917
   },
   {
    "id": 81,
@@ -2010,8 +2016,12 @@
    "score": 62.6,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 45.6,
+   "filled_ts": "2026-12-18T01:15:00+00:00",
+   "journal_id": 80,
+   "last_price": 0.002961321098585532,
+   "event": "NONE"
   },
   {
    "id": 87,
@@ -2051,14 +2061,56 @@
    "score": 52.6,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "open",
+   "value_usd": 49.26,
+   "filled_ts": "2026-12-18T02:30:00+00:00",
+   "journal_id": 81,
+   "last_price": 0.013049499649145152,
+   "event": "NONE"
+  },
+  {
+   "id": 89,
+   "symbol": "SAKURA",
+   "contract": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+   "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+   "chain": "solana",
+   "scan_ts": "2026-12-18T06:43:32.836276+00:00",
+   "action": "WAIT",
+   "price": 0.0007158,
+   "entry": 0.000772658880329779,
+   "stop": 0.0006567600482803121,
+   "score": 58.0,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 90,
+   "symbol": "NOAH",
+   "contract": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "pool": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
+   "chain": "solana",
+   "scan_ts": "2026-12-18T06:43:32.836276+00:00",
+   "action": "WAIT",
+   "price": 0.001977,
+   "entry": 0.0021449972246480997,
+   "stop": 0.0017325525687698403,
+   "score": 56.8,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 72,
- "last_run": "2026-12-18T00:45:04.884453+00:00",
+ "runs": 73,
+ "last_run": "2026-12-18T06:43:32.836276+00:00",
  "last_log": [
-  "$Punch: closed (stopped out), -18% after costs, $-9.17",
-  "$CLAUDIA (score 53): WAIT, buy if it reaches 0.0127254 within 24h, stop 0.0108165"
+  "$FLOAT: closed (72h time limit), -16% after costs, $-8.02",
+  "$NOVA: closed (took profits), +67% after costs, $+33.51",
+  "$PINO: bought $50 at 0.00312006",
+  "$CLAUDIA: bought $50 at 0.0127254",
+  "$SAKURA (score 58): WAIT, buy if it reaches 0.000772659 within 24h, stop 0.00065676",
+  "$NOAH (score 57): WAIT, buy if it reaches 0.002145 within 24h, stop 0.00173255"
  ]
 }
