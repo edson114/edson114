@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 218.54692766461642,
- "next_id": 91,
+ "cash": 209.38026099794973,
+ "next_id": 92,
  "positions": [
   {
    "id": 1,
@@ -2017,10 +2017,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 45.6,
+   "value_usd": 43.7,
    "filled_ts": "2026-12-18T01:15:00+00:00",
    "journal_id": 80,
-   "last_price": 0.002961321098585532,
+   "last_price": 0.0028381978201311715,
    "event": "NONE"
   },
   {
@@ -2062,10 +2062,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 49.26,
+   "value_usd": 42.16,
    "filled_ts": "2026-12-18T02:30:00+00:00",
    "journal_id": 81,
-   "last_price": 0.013049499649145152,
+   "last_price": 0.011167705616694992,
    "event": "NONE"
   },
   {
@@ -2082,8 +2082,15 @@
    "score": 58.0,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 40.83,
+   "filled_ts": "2026-12-18T07:00:00+00:00",
+   "journal_id": 82,
+   "last_price": 0.000648725409020753,
+   "event": "STOP",
+   "closed_ts": "2026-12-18T13:59:17.873072+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
   },
   {
    "id": 90,
@@ -2101,16 +2108,30 @@
    "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
+  },
+  {
+   "id": 91,
+   "symbol": "SLUSH",
+   "contract": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
+   "pool": "4mCPhHRr2d2ZpjEVd17k4SXJFMJ8GPfJ7MLNvjrAMLvt",
+   "chain": "solana",
+   "scan_ts": "2026-12-18T13:59:17.873072+00:00",
+   "action": "WAIT",
+   "price": 0.001029,
+   "entry": 0.0009456572948965055,
+   "stop": 0.0008038087006620296,
+   "score": 72.1,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 73,
- "last_run": "2026-12-18T06:43:32.836276+00:00",
+ "runs": 74,
+ "last_run": "2026-12-18T13:59:17.873072+00:00",
  "last_log": [
-  "$FLOAT: closed (72h time limit), -16% after costs, $-8.02",
-  "$NOVA: closed (took profits), +67% after costs, $+33.51",
-  "$PINO: bought $50 at 0.00312006",
-  "$CLAUDIA: bought $50 at 0.0127254",
-  "$SAKURA (score 58): WAIT, buy if it reaches 0.000772659 within 24h, stop 0.00065676",
-  "$NOAH (score 57): WAIT, buy if it reaches 0.002145 within 24h, stop 0.00173255"
+  "$SAKURA: bought $50 at 0.000772659",
+  "$SAKURA: closed (stopped out), -18% after costs, $-9.17",
+  "$SLUSH (score 72): WAIT, buy if it reaches 0.000945657 within 24h, stop 0.000803809"
  ]
 }
