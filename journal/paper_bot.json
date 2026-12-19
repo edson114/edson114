@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 189.01572683874952,
- "next_id": 94,
+ "cash": 179.84906017208286,
+ "next_id": 95,
  "positions": [
   {
    "id": 1,
@@ -2017,10 +2017,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 48.32,
+   "value_usd": 46.53,
    "filled_ts": "2026-12-18T01:15:00+00:00",
    "journal_id": 80,
-   "last_price": 0.003138213496171045,
+   "last_price": 0.0030219765941080306,
    "event": "NONE"
   },
   {
@@ -2061,12 +2061,15 @@
    "score": 52.6,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 43.95,
+   "status": "closed",
+   "value_usd": 40.83,
    "filled_ts": "2026-12-18T02:30:00+00:00",
    "journal_id": 81,
-   "last_price": 0.011641318850654753,
-   "event": "NONE"
+   "last_price": 0.011718286461244794,
+   "event": "STOP",
+   "closed_ts": "2026-12-19T02:17:32.238597+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
   },
   {
    "id": 89,
@@ -2155,10 +2158,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 37.12,
+   "value_usd": 37.06,
    "filled_ts": "2026-12-18T20:30:00+00:00",
    "journal_id": 85,
-   "last_price": 0.00034186344588326095,
+   "last_price": 0.00034122667295156695,
    "event": "NONE"
   },
   {
@@ -2177,11 +2180,29 @@
    "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
+  },
+  {
+   "id": 94,
+   "symbol": "Punch",
+   "contract": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "chain": "solana",
+   "scan_ts": "2026-12-19T02:17:32.238597+00:00",
+   "action": "WAIT",
+   "price": 0.001227,
+   "entry": 0.0012495469647265747,
+   "stop": 0.0010621149200175884,
+   "score": 73.2,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 76,
- "last_run": "2026-12-18T22:52:35.306973+00:00",
+ "runs": 77,
+ "last_run": "2026-12-19T02:17:32.238597+00:00",
  "last_log": [
-  "$DMR: bought $50 at 0.000442371"
+  "$CLAUDIA: closed (stopped out), -18% after costs, $-9.17",
+  "$Punch (score 73): WAIT, buy if it reaches 0.00124955 within 24h, stop 0.00106211"
  ]
 }
