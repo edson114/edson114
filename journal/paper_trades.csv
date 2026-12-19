@@ -84,3 +84,4 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 83,CLOSED,NOAH,5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt,2026-12-18,0.002144997225,50.00,23310.05347,23310.05347,38.80,2026-12-18,0.001664609331,-11.20,-22.4,no,yes,"paper bot, WAIT, score 57 | paper bot exit: STOP"
 84,CLOSED,SLUSH,HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump,2026-12-18,0.0009456572949,50.00,52873.27689,52873.27689,40.83,2026-12-18,0.0007722867909,-9.17,-18.3,no,yes,"paper bot, WAIT, score 72 | paper bot exit: STOP"
 85,OPEN,DMR,63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump,2026-12-18,0.0004423711694,50.00,113027.2573,0,0,,,,,no,yes,"paper bot, WAIT, score 74"
+86,OPEN,PUNCH,NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,2026-12-19,0.001249546965,50.00,40014.50238,0,0,,,,,no,yes,"paper bot, WAIT, score 73"

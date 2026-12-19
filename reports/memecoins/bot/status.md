@@ -1,10 +1,10 @@
-# Paper Bot: 2026-12-19 02:17 UTC
+# Paper Bot: 2026-12-19 09:23 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $363.44** (-63.7% vs the $1,000 start). Cash $179.85, 2 open, 2 pending, 83 closed. Runs: 77.
+**Equity: $358.05** (-64.2% vs the $1,000 start). Cash $179.85, 3 open, 1 pending, 83 closed. Runs: 78.
 
-Phase 1 progress: 83/50 closed trades (2 open)  
+Phase 1 progress: 83/50 closed trades (3 open)  
 Win rate: 12% (10 wins, 73 losses)  
 Average win: +42.4%   Average loss: -22.8%  
 Expectancy: -14.9% per trade  
@@ -15,15 +15,15 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 86 | $PINO | 0.00312006 | 0.00302198 | $46.53 | -7% | 0.00254611 | 2026-12-18T01:15 |
-| 92 | $DMR | 0.000442371 | 0.000341227 | $37.06 | -26% | 0.000287541 | 2026-12-18T20:30 |
+| 86 | $PINO | 0.00312006 | 0.00306815 | $47.24 | -6% | 0.00254611 | 2026-12-18T01:15 |
+| 92 | $DMR | 0.000442371 | 0.000317785 | $34.51 | -31% | 0.000287541 | 2026-12-18T20:30 |
+| 94 | $Punch | 0.00124955 | 0.00120822 | $46.45 | -7% | 0.00106211 | 2026-12-19T02:30 |
 
 ## Waiting for entry
 
 | # | Coin | Score | Entry | Stop | Expires |
 |---|---|---|---|---|---|
 | 93 | $TWO | 64 | 0.00266954 | 0.00226911 | 12-19 18:59 |
-| 94 | $Punch | 73 | 0.00124955 | 0.00106211 | 12-20 02:17 |
 
 ## Last closed
 
@@ -42,5 +42,4 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Last run
 
-- $CLAUDIA: closed (stopped out), -18% after costs, $-9.17
-- $Punch (score 73): WAIT, buy if it reaches 0.00124955 within 24h, stop 0.00106211
+- $Punch: bought $50 at 0.00124955
