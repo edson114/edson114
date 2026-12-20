@@ -1,23 +1,29 @@
-# Paper Bot: 2026-12-19 23:09 UTC
+# Paper Bot: 2026-12-20 01:58 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $338.32** (-66.2% vs the $1,000 start). Cash $191.11, 3 open, 0 pending, 86 closed. Runs: 81.
+**Equity: $333.71** (-66.6% vs the $1,000 start). Cash $141.11, 3 open, 1 pending, 86 closed. Runs: 82.
 
 Phase 1 progress: 86/50 closed trades (3 open)  
 Win rate: 12% (10 wins, 76 losses)  
 Average win: +42.4%   Average loss: -22.9%  
 Expectancy: -15.3% per trade  
-Total P&L: $-658.94   Today: $-47.91  
-Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
+Total P&L: $-658.94   Today: $+0.00  
+Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Open
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 95 | $three | 0.0009832 | 0.00106264 | $51.92 | +4% | 0.000752617 | 2026-12-19T15:30 |
-| 96 | $CLANKER | 0.000588518 | 0.000603229 | $49.24 | -2% | 0.000382537 | 2026-12-19T20:00 |
-| 97 | $JIMMY | 0.000253876 | 0.000243358 | $46.05 | -8% | 0.000202467 | 2026-12-19T21:00 |
+| 95 | $three | 0.0009832 | 0.000931482 | $45.51 | -9% | 0.000752617 | 2026-12-19T15:30 |
+| 96 | $CLANKER | 0.000588518 | 0.000677469 | $55.30 | +11% | 0.000382537 | 2026-12-19T20:00 |
+| 97 | $JIMMY | 0.000253876 | 0.000220858 | $41.79 | -16% | 0.000202467 | 2026-12-19T21:00 |
+
+## Waiting for entry
+
+| # | Coin | Score | Entry | Stop | Expires |
+|---|---|---|---|---|---|
+| 98 | $LAMPORT | 58 | 0.0002914 | 0.00018941 | 12-21 01:58 |
 
 ## Last closed
 
@@ -36,7 +42,4 @@ Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 ## Last run
 
-- $DMR: closed (stopped out), -38% after costs, $-18.77
-- $CLANKER: bought $50 at 0.000588518
-- $JIMMY: bought $50 at 0.000253876
-- daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)
+- $LAMPORT (score 58): BUY NOW, buy at the scan price, stop 0.00018941
