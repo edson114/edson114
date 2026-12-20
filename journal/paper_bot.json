@@ -2251,10 +2251,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 40.57,
+   "value_usd": 43.36,
    "filled_ts": "2026-12-19T20:00:00+00:00",
    "journal_id": 88,
-   "last_price": 0.0004970006950680956,
+   "last_price": 0.000531152730802415,
    "event": "NONE"
   },
   {
@@ -2296,10 +2296,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 144.29,
+   "value_usd": 133.81,
    "filled_ts": "2026-12-20T02:00:00+00:00",
    "journal_id": 90,
-   "last_price": 0.0008783847218374942,
+   "last_price": 0.0006240696128978919,
    "event": "TARGET"
   },
   {
@@ -2327,8 +2327,8 @@
    "ret_net": -0.18333333333333335
   }
  ],
- "runs": 85,
- "last_run": "2026-12-20T20:09:21.049394+00:00",
+ "runs": 86,
+ "last_run": "2026-12-20T23:40:28.001782+00:00",
  "last_log": [
   "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
  ]
