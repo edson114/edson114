@@ -1,7 +1,7 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 129.42155426382837,
+ "cash": 207.02778106908661,
  "next_id": 100,
  "positions": [
   {
@@ -2226,12 +2226,15 @@
    "score": 72.6,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 41.91,
+   "status": "closed",
+   "value_usd": 36.77,
    "filled_ts": "2026-12-19T15:30:00+00:00",
    "journal_id": 87,
-   "last_price": 0.0008577048775195205,
-   "event": "NONE"
+   "last_price": 0.0006973002714710981,
+   "event": "STOP",
+   "closed_ts": "2026-12-20T15:17:47.827267+00:00",
+   "ret": -0.2345234420129919,
+   "ret_net": -0.2645421305615021
   },
   {
    "id": 96,
@@ -2248,10 +2251,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 40.8,
+   "value_usd": 42.73,
    "filled_ts": "2026-12-19T20:00:00+00:00",
    "journal_id": 88,
-   "last_price": 0.0004997730674111296,
+   "last_price": 0.0005234531984256698,
    "event": "NONE"
   },
   {
@@ -2293,10 +2296,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 159.72,
+   "value_usd": 141.93,
    "filled_ts": "2026-12-20T02:00:00+00:00",
    "journal_id": 90,
-   "last_price": 0.0012527863959911972,
+   "last_price": 0.0008210906153266136,
    "event": "TARGET"
   },
   {
@@ -2313,15 +2316,23 @@
    "score": 64.3,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "closed",
+   "value_usd": 40.83,
+   "filled_ts": "2026-12-20T08:30:00+00:00",
+   "journal_id": 91,
+   "last_price": 0.00017526723583188847,
+   "event": "STOP",
+   "closed_ts": "2026-12-20T15:17:47.827267+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
   }
  ],
- "runs": 83,
- "last_run": "2026-12-20T08:20:15.322826+00:00",
+ "runs": 84,
+ "last_run": "2026-12-20T15:17:47.827267+00:00",
  "last_log": [
-  "$JIMMY: closed (stopped out), -23% after costs, $-11.69",
-  "$LAMPORT: bought $50 at 0.0002914",
-  "$OSTR (score 64): WAIT, buy if it reaches 0.000189968 within 24h, stop 0.000161472"
+  "$three: closed (stopped out), -26% after costs, $-13.23",
+  "$OSTR: bought $50 at 0.000189968",
+  "$OSTR: closed (stopped out), -18% after costs, $-9.17",
+  "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
  ]
 }
