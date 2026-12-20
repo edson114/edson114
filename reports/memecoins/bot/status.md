@@ -1,8 +1,8 @@
-# Paper Bot: 2026-12-20 15:17 UTC
+# Paper Bot: 2026-12-20 20:09 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $391.69** (-60.8% vs the $1,000 start). Cash $207.03, 2 open, 0 pending, 89 closed. Runs: 84.
+**Equity: $391.89** (-60.8% vs the $1,000 start). Cash $207.03, 2 open, 0 pending, 89 closed. Runs: 85.
 
 Phase 1 progress: 89/50 closed trades (2 open)  
 Win rate: 11% (10 wins, 79 losses)  
@@ -15,8 +15,8 @@ Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 96 | $CLANKER | 0.000588518 | 0.000523453 | $42.73 | -15% | 0.000382537 | 2026-12-19T20:00 |
-| 98 | $LAMPORT | 0.0002914 | 0.000821091 | $141.93 | +184% | 0.00018941 | 2026-12-20T02:00 |
+| 96 | $CLANKER | 0.000588518 | 0.000497001 | $40.57 | -19% | 0.000382537 | 2026-12-19T20:00 |
+| 98 | $LAMPORT | 0.0002914 | 0.000878385 | $144.29 | +189% | 0.00018941 | 2026-12-20T02:00 |
 
 ## Last closed
 
@@ -35,7 +35,4 @@ Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 ## Last run
 
-- $three: closed (stopped out), -26% after costs, $-13.23
-- $OSTR: bought $50 at 0.000189968
-- $OSTR: closed (stopped out), -18% after costs, $-9.17
 - daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)
