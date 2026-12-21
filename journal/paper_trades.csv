@@ -90,3 +90,5 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 89,CLOSED,JIMMY,38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump,2026-12-19,0.0002538759891,50.00,196946.5493,196946.5493,38.31,2026-12-20,0.0001945271896,-11.69,-23.4,no,yes,"paper bot, WAIT, score 61 | paper bot exit: STOP"
 90,OPEN,LAMPORT,D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun,2026-12-20,0.0002914,50.00,171585.4496,0,0,,,,,no,yes,"paper bot, BUY NOW, score 58"
 91,CLOSED,OSTR,5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump,2026-12-20,0.0001899675633,50.00,263202.8286,263202.8286,40.83,2026-12-20,0.0001551401767,-9.17,-18.3,no,yes,"paper bot, WAIT, score 64 | paper bot exit: STOP"
+92,OPEN,SENSE,GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun,2026-12-21,0.0006096534283,50.00,82013.80929,0,0,,,,,no,yes,"paper bot, WAIT, score 70"
+93,CLOSED,TWO,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,2026-12-21,0.002568,50.00,19470.40498,19470.40498,40.83,2026-12-21,0.0020972,-9.17,-18.3,no,yes,"paper bot, BUY NOW, score 58 | paper bot exit: STOP"

@@ -1,34 +1,35 @@
-# Paper Bot: 2026-12-21 05:51 UTC
+# Paper Bot: 2026-12-21 15:42 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $386.76** (-61.3% vs the $1,000 start). Cash $107.03, 2 open, 2 pending, 89 closed. Runs: 87.
+**Equity: $400.40** (-60.0% vs the $1,000 start). Cash $97.86, 3 open, 1 pending, 90 closed. Runs: 88.
 
-Phase 1 progress: 89/50 closed trades (2 open)  
-Win rate: 11% (10 wins, 79 losses)  
-Average win: +42.4%   Average loss: -22.9%  
+Phase 1 progress: 90/50 closed trades (3 open)  
+Win rate: 11% (10 wins, 80 losses)  
+Average win: +42.4%   Average loss: -22.8%  
 Expectancy: -15.6% per trade  
-Total P&L: $-693.03   Today: $+0.00  
+Total P&L: $-702.20   Today: $-9.17  
 Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Open
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 96 | $CLANKER | 0.000588518 | 0.000512452 | $41.83 | -16% | 0.000382537 | 2026-12-19T20:00 |
-| 98 | $LAMPORT | 0.0002914 | 0.000723328 | $137.90 | +176% | 0.00018941 | 2026-12-20T02:00 |
+| 96 | $CLANKER | 0.000588518 | 0.000917145 | $74.86 | +50% | 0.000382537 | 2026-12-19T20:00 |
+| 98 | $LAMPORT | 0.0002914 | 0.000473181 | $127.59 | +155% | 0.00018941 | 2026-12-20T02:00 |
+| 100 | $SENSE | 0.000609653 | 0.00063569 | $50.09 | +0% | 0.000481481 | 2026-12-21T07:30 |
 
 ## Waiting for entry
 
 | # | Coin | Score | Entry | Stop | Expires |
 |---|---|---|---|---|---|
-| 100 | $SENSE | 70 | 0.000609653 | 0.000481481 | 12-22 05:51 |
-| 101 | $TWO | 58 | 0.002568 | 0.0021828 | 12-22 05:51 |
+| 102 | $SAKURA | 60 | 0.000459501 | 0.000390576 | 12-22 15:42 |
 
 ## Last closed
 
 | # | Coin | Result | After costs | P&L | Closed |
 |---|---|---|---|---|---|
+| 101 | $TWO | STOP | -18% | $-9.17 | 2026-12-21T15:42 |
 | 95 | $three | STOP | -26% | $-13.23 | 2026-12-20T15:17 |
 | 99 | $OSTR | STOP | -18% | $-9.17 | 2026-12-20T15:17 |
 | 97 | $JIMMY | STOP | -23% | $-11.69 | 2026-12-20T08:20 |
@@ -38,9 +39,10 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 | 88 | $CLAUDIA | STOP | -18% | $-9.17 | 2026-12-19T02:17 |
 | 90 | $NOAH | STOP | -22% | $-11.20 | 2026-12-18T18:59 |
 | 91 | $SLUSH | STOP | -18% | $-9.17 | 2026-12-18T18:59 |
-| 89 | $SAKURA | STOP | -18% | $-9.17 | 2026-12-18T13:59 |
 
 ## Last run
 
-- $SENSE (score 70): WAIT, buy if it reaches 0.000609653 within 24h, stop 0.000481481
-- $TWO (score 58): BUY NOW, buy at the scan price, stop 0.0021828
+- $SENSE: bought $50 at 0.000609653
+- $TWO: bought $50 at 0.002568
+- $TWO: closed (stopped out), -18% after costs, $-9.17
+- $SAKURA (score 60): WAIT, buy if it reaches 0.000459501 within 24h, stop 0.000390576
