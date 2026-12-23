@@ -1,10 +1,10 @@
-# Paper Bot: 2026-12-23 07:20 UTC
+# Paper Bot: 2026-12-23 15:51 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $340.29** (-66.0% vs the $1,000 start). Cash $144.67, 3 open, 1 pending, 97 closed. Runs: 94.
+**Equity: $356.43** (-64.4% vs the $1,000 start). Cash $144.67, 4 open, 0 pending, 97 closed. Runs: 95.
 
-Phase 1 progress: 97/50 closed trades (3 open)  
+Phase 1 progress: 97/50 closed trades (4 open)  
 Win rate: 12% (12 wins, 85 losses)  
 Average win: +53.7%   Average loss: -23.0%  
 Expectancy: -13.5% per trade  
@@ -15,15 +15,10 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 106 | $CLAUDIA | 0.00927724 | 0.00909787 | $47.11 | -6% | 0.00788565 | 2026-12-23T01:15 |
-| 107 | $AgenC | 0.00241642 | 0.00241497 | $48.01 | -4% | 0.00205396 | 2026-12-23T00:45 |
-| 108 | $TWO | 0.001878 | 0.00197402 | $50.50 | +1% | 0.0015963 | 2026-12-23T00:45 |
-
-## Waiting for entry
-
-| # | Coin | Score | Entry | Stop | Expires |
-|---|---|---|---|---|---|
-| 109 | $PRECIOUS | 82 | 0.001069 | 0.000731565 | 12-24 07:20 |
+| 106 | $CLAUDIA | 0.00927724 | 0.00923965 | $47.84 | -4% | 0.00788565 | 2026-12-23T01:15 |
+| 107 | $AgenC | 0.00241642 | 0.00228858 | $45.50 | -9% | 0.00205396 | 2026-12-23T00:45 |
+| 108 | $TWO | 0.001878 | 0.00201185 | $51.46 | +3% | 0.0015963 | 2026-12-23T00:45 |
+| 109 | $PRECIOUS | 0.001069 | 0.000841932 | $66.96 | +34% | 0.000731565 | 2026-12-23T07:30 |
 
 ## Last closed
 
@@ -42,8 +37,4 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Last run
 
-- $LAMPORT: closed (took profits), +148% after costs, $+74.06
-- $CLAUDIA: bought $50 at 0.00927724
-- $AgenC: bought $50 at 0.00241642
-- $TWO: bought $50 at 0.001878
-- $PRECIOUS (score 82): BUY NOW, buy at the scan price, stop 0.000731565
+- $PRECIOUS: bought $50 at 0.001069
