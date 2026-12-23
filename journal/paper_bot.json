@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 144.6671682598356,
- "next_id": 110,
+ "cash": 159.14408492867568,
+ "next_id": 111,
  "positions": [
   {
    "id": 1,
@@ -2491,10 +2491,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 47.84,
+   "value_usd": 46.14,
    "filled_ts": "2026-12-23T01:15:00+00:00",
    "journal_id": 98,
-   "last_price": 0.009239650131987773,
+   "last_price": 0.008910872537284377,
    "event": "NONE"
   },
   {
@@ -2512,10 +2512,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 45.5,
+   "value_usd": 47.3,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 99,
-   "last_price": 0.002288582900511914,
+   "last_price": 0.002379224265001266,
    "event": "NONE"
   },
   {
@@ -2533,10 +2533,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 51.46,
+   "value_usd": 51.81,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 100,
-   "last_price": 0.002011847486018733,
+   "last_price": 0.0020255101411779733,
    "event": "NONE"
   },
   {
@@ -2553,17 +2553,38 @@
    "score": 82.1,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 66.96,
+   "status": "closed",
+   "value_usd": 64.48,
    "filled_ts": "2026-12-23T07:30:00+00:00",
    "journal_id": 101,
-   "last_price": 0.0008419323662904855,
-   "event": "TARGET"
+   "last_price": 0.0007920466969996198,
+   "event": "TARGET",
+   "closed_ts": "2026-12-23T21:22:44.963574+00:00",
+   "ret": 0.34217255106565103,
+   "ret_net": 0.2895383333768018
+  },
+  {
+   "id": 110,
+   "symbol": "SOLC",
+   "contract": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "chain": "solana",
+   "scan_ts": "2026-12-23T21:22:44.963574+00:00",
+   "action": "WAIT",
+   "price": 0.002942,
+   "entry": 0.0025467856746312816,
+   "stop": 0.001867970520353989,
+   "score": 64.9,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 95,
- "last_run": "2026-12-23T15:51:09.625742+00:00",
+ "runs": 96,
+ "last_run": "2026-12-23T21:22:44.963574+00:00",
  "last_log": [
-  "$PRECIOUS: bought $50 at 0.001069"
+  "$PRECIOUS: closed (took profits), +29% after costs, $+14.48",
+  "$SOLC (score 65): WAIT, buy if it reaches 0.00254679 within 24h, stop 0.00186797"
  ]
 }
