@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 140.8107515953423,
- "next_id": 113,
+ "cash": 131.64408492867565,
+ "next_id": 114,
  "positions": [
   {
    "id": 1,
@@ -2514,12 +2514,15 @@
    "score": 50.6,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 50.47,
+   "status": "closed",
+   "value_usd": 40.83,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 99,
-   "last_price": 0.002538595042378723,
-   "event": "NONE"
+   "last_price": 0.0022065524331520772,
+   "event": "STOP",
+   "closed_ts": "2026-12-24T23:02:49.316052+00:00",
+   "ret": -0.1499999999999999,
+   "ret_net": -0.18333333333333324
   },
   {
    "id": 108,
@@ -2536,10 +2539,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 46.99,
+   "value_usd": 46.23,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 100,
-   "last_price": 0.001836809119650146,
+   "last_price": 0.0018072381570970154,
    "event": "NONE"
   },
   {
@@ -2581,10 +2584,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 47.04,
+   "value_usd": 48.72,
    "filled_ts": "2026-12-23T21:30:00+00:00",
    "journal_id": 102,
-   "last_price": 0.002493622607579577,
+   "last_price": 0.002582684095888555,
    "event": "NONE"
   },
   {
@@ -2625,15 +2628,36 @@
    "score": 82.6,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "open",
+   "value_usd": 41.31,
+   "filled_ts": "2026-12-24T18:00:00+00:00",
+   "journal_id": 104,
+   "last_price": 0.0002549958296760576,
+   "event": "NONE"
+  },
+  {
+   "id": 113,
+   "symbol": "Jesus",
+   "contract": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+   "chain": "solana",
+   "scan_ts": "2026-12-24T23:02:49.316052+00:00",
+   "action": "WAIT",
+   "price": 0.0001648,
+   "entry": 0.00017045706920280464,
+   "stop": 0.00014488850882238394,
+   "score": 68.9,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 99,
- "last_run": "2026-12-24T17:48:32.554939+00:00",
+ "runs": 100,
+ "last_run": "2026-12-24T23:02:49.316052+00:00",
  "last_log": [
-  "$Qavvi: bought $50 at 0.0004271",
-  "$Qavvi: closed (stopped out), -18% after costs, $-9.17",
-  "$KM (score 83): BUY NOW, buy at the scan price, stop 0.000192725"
+  "$AgenC: closed (stopped out), -18% after costs, $-9.17",
+  "$KM: bought $50 at 0.0002965",
+  "$Jesus (score 69): WAIT, buy if it reaches 0.000170457 within 24h, stop 0.000144889"
  ]
 }
