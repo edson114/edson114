@@ -1,29 +1,24 @@
-# Paper Bot: 2026-12-23 21:22 UTC
+# Paper Bot: 2026-12-24 02:43 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $354.39** (-64.6% vs the $1,000 start). Cash $159.14, 3 open, 1 pending, 98 closed. Runs: 96.
+**Equity: $355.41** (-64.5% vs the $1,000 start). Cash $159.14, 4 open, 0 pending, 98 closed. Runs: 97.
 
-Phase 1 progress: 98/50 closed trades (3 open)  
+Phase 1 progress: 98/50 closed trades (4 open)  
 Win rate: 13% (13 wins, 85 losses)  
 Average win: +51.8%   Average loss: -23.0%  
 Expectancy: -13.1% per trade  
-Total P&L: $-640.93   Today: $+96.71  
+Total P&L: $-640.93   Today: $+0.00  
 Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Open
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 106 | $CLAUDIA | 0.00927724 | 0.00891087 | $46.14 | -8% | 0.00788565 | 2026-12-23T01:15 |
-| 107 | $AgenC | 0.00241642 | 0.00237922 | $47.30 | -5% | 0.00205396 | 2026-12-23T00:45 |
-| 108 | $TWO | 0.001878 | 0.00202551 | $51.81 | +4% | 0.0015963 | 2026-12-23T00:45 |
-
-## Waiting for entry
-
-| # | Coin | Score | Entry | Stop | Expires |
-|---|---|---|---|---|---|
-| 110 | $SOLC | 65 | 0.00254679 | 0.00186797 | 12-24 21:22 |
+| 106 | $CLAUDIA | 0.00927724 | 0.00830134 | $42.99 | -14% | 0.00788565 | 2026-12-23T01:15 |
+| 107 | $AgenC | 0.00241642 | 0.00250408 | $49.78 | -0% | 0.00205396 | 2026-12-23T00:45 |
+| 108 | $TWO | 0.001878 | 0.00199452 | $51.02 | +2% | 0.0015963 | 2026-12-23T00:45 |
+| 110 | $SOLC | 0.00254679 | 0.00278234 | $52.48 | +5% | 0.00186797 | 2026-12-23T21:30 |
 
 ## Last closed
 
@@ -42,5 +37,4 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Last run
 
-- $PRECIOUS: closed (took profits), +29% after costs, $+14.48
-- $SOLC (score 65): WAIT, buy if it reaches 0.00254679 within 24h, stop 0.00186797
+- $SOLC: bought $50 at 0.00254679

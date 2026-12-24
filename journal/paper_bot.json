@@ -2491,10 +2491,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 46.14,
+   "value_usd": 42.99,
    "filled_ts": "2026-12-23T01:15:00+00:00",
    "journal_id": 98,
-   "last_price": 0.008910872537284377,
+   "last_price": 0.008301343332469933,
    "event": "NONE"
   },
   {
@@ -2512,10 +2512,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 47.3,
+   "value_usd": 49.78,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 99,
-   "last_price": 0.002379224265001266,
+   "last_price": 0.002504078487703111,
    "event": "NONE"
   },
   {
@@ -2533,10 +2533,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 51.81,
+   "value_usd": 51.02,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 100,
-   "last_price": 0.0020255101411779733,
+   "last_price": 0.001994517800370867,
    "event": "NONE"
   },
   {
@@ -2577,14 +2577,17 @@
    "score": 64.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 52.48,
+   "filled_ts": "2026-12-23T21:30:00+00:00",
+   "journal_id": 102,
+   "last_price": 0.002782343357678084,
+   "event": "NONE"
   }
  ],
- "runs": 96,
- "last_run": "2026-12-23T21:22:44.963574+00:00",
+ "runs": 97,
+ "last_run": "2026-12-24T02:43:31.861586+00:00",
  "last_log": [
-  "$PRECIOUS: closed (took profits), +29% after costs, $+14.48",
-  "$SOLC (score 65): WAIT, buy if it reaches 0.00254679 within 24h, stop 0.00186797"
+  "$SOLC: bought $50 at 0.00254679"
  ]
 }
