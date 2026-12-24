@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 159.14408492867568,
- "next_id": 111,
+ "cash": 149.977418262009,
+ "next_id": 112,
  "positions": [
   {
    "id": 1,
@@ -2490,12 +2490,15 @@
    "score": 55.7,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 42.99,
+   "status": "closed",
+   "value_usd": 40.83,
    "filled_ts": "2026-12-23T01:15:00+00:00",
    "journal_id": 98,
-   "last_price": 0.008301343332469933,
-   "event": "NONE"
+   "last_price": 0.008429845406956007,
+   "event": "STOP",
+   "closed_ts": "2026-12-24T10:37:22.029004+00:00",
+   "ret": -0.15000000000000013,
+   "ret_net": -0.18333333333333346
   },
   {
    "id": 107,
@@ -2512,10 +2515,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 49.78,
+   "value_usd": 52.25,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 99,
-   "last_price": 0.002504078487703111,
+   "last_price": 0.0026281754081910356,
    "event": "NONE"
   },
   {
@@ -2533,10 +2536,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 51.02,
+   "value_usd": 50.0,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 100,
-   "last_price": 0.001994517800370867,
+   "last_price": 0.001954654802073559,
    "event": "NONE"
   },
   {
@@ -2578,16 +2581,34 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 52.48,
+   "value_usd": 56.14,
    "filled_ts": "2026-12-23T21:30:00+00:00",
    "journal_id": 102,
-   "last_price": 0.002782343357678084,
+   "last_price": 0.002976219277154247,
    "event": "NONE"
+  },
+  {
+   "id": 111,
+   "symbol": "Qavvi",
+   "contract": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+   "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+   "chain": "solana",
+   "scan_ts": "2026-12-24T10:37:22.029004+00:00",
+   "action": "BUY NOW",
+   "price": 0.0004271,
+   "entry": 0.0004271,
+   "stop": 0.00036303499999999994,
+   "score": 66.9,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 97,
- "last_run": "2026-12-24T02:43:31.861586+00:00",
+ "runs": 98,
+ "last_run": "2026-12-24T10:37:22.029004+00:00",
  "last_log": [
-  "$SOLC: bought $50 at 0.00254679"
+  "$CLAUDIA: closed (stopped out), -18% after costs, $-9.17",
+  "$Qavvi (score 67): BUY NOW, buy at the scan price, stop 0.000363035"
  ]
 }
