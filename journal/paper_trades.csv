@@ -101,3 +101,4 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 100,OPEN,TWO,7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump,2026-12-23,0.001878,50.00,26624.06816,0,0,,,,,no,yes,"paper bot, BUY NOW, score 42"
 101,CLOSED,PRECIOUS,svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump,2026-12-23,0.001069,50.00,46772.68475,46772.68475,64.48,2026-12-23,0.001378516478,14.48,29.0,no,yes,"paper bot, BUY NOW, score 82 | paper bot exit: TARGET"
 102,OPEN,SOLC,9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC,2026-12-23,0.002546785675,50.00,19632.59041,0,0,,,,,no,yes,"paper bot, WAIT, score 65"
+103,CLOSED,QAVVI,F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump,2026-12-24,0.0004271,50.00,117068.6022,117068.6022,40.83,2026-12-24,0.0003487983333,-9.17,-18.3,no,yes,"paper bot, BUY NOW, score 67 | paper bot exit: STOP"
