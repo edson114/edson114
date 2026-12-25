@@ -2539,10 +2539,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 46.23,
+   "value_usd": 47.03,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 100,
-   "last_price": 0.0018072381570970154,
+   "last_price": 0.0018384931817598065,
    "event": "NONE"
   },
   {
@@ -2584,10 +2584,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 48.72,
+   "value_usd": 42.86,
    "filled_ts": "2026-12-23T21:30:00+00:00",
    "journal_id": 102,
-   "last_price": 0.002582684095888555,
+   "last_price": 0.002272439730364495,
    "event": "NONE"
   },
   {
@@ -2629,11 +2629,11 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 41.31,
+   "value_usd": 89.87,
    "filled_ts": "2026-12-24T18:00:00+00:00",
    "journal_id": 104,
-   "last_price": 0.0002549958296760576,
-   "event": "NONE"
+   "last_price": 0.0005163704416751328,
+   "event": "TARGET"
   },
   {
    "id": 113,
@@ -2649,15 +2649,17 @@
    "score": 68.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 44.22,
+   "filled_ts": "2026-12-25T00:30:00+00:00",
+   "journal_id": 105,
+   "last_price": 0.00015690371062795618,
+   "event": "NONE"
   }
  ],
- "runs": 100,
- "last_run": "2026-12-24T23:02:49.316052+00:00",
+ "runs": 101,
+ "last_run": "2026-12-25T03:12:31.319348+00:00",
  "last_log": [
-  "$AgenC: closed (stopped out), -18% after costs, $-9.17",
-  "$KM: bought $50 at 0.0002965",
-  "$Jesus (score 69): WAIT, buy if it reaches 0.000170457 within 24h, stop 0.000144889"
+  "$Jesus: bought $50 at 0.000170457"
  ]
 }
