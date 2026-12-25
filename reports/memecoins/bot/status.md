@@ -1,23 +1,21 @@
-# Paper Bot: 2026-12-25 10:45 UTC
+# Paper Bot: 2026-12-25 17:49 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $345.08** (-65.5% vs the $1,000 start). Cash $116.88, 3 open, 1 pending, 102 closed. Runs: 102.
+**Equity: $338.64** (-66.1% vs the $1,000 start). Cash $198.55, 1 open, 1 pending, 104 closed. Runs: 103.
 
-Phase 1 progress: 102/50 closed trades (3 open)  
-Win rate: 13% (13 wins, 89 losses)  
-Average win: +51.8%   Average loss: -22.9%  
-Expectancy: -13.4% per trade  
-Total P&L: $-683.21   Today: $-14.77  
-Daily loss limit (-3% of $1,000 = -$30): ok
+Phase 1 progress: 104/50 closed trades (1 open)  
+Win rate: 12% (13 wins, 91 losses)  
+Average win: +51.8%   Average loss: -22.8%  
+Expectancy: -13.5% per trade  
+Total P&L: $-701.55   Today: $-33.11  
+Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 ## Open
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 108 | $TWO | 0.001878 | 0.00169158 | $43.27 | -13% | 0.0015963 | 2026-12-23T00:45 |
-| 112 | $KM | 0.0002965 | 0.000472934 | $86.35 | +73% | 0.000192725 | 2026-12-24T18:00 |
-| 113 | $Jesus | 0.000170457 | 0.000172361 | $48.58 | -3% | 0.000144889 | 2026-12-25T00:30 |
+| 112 | $KM | 0.0002965 | 0.000519033 | $90.09 | +80% | 0.000192725 | 2026-12-24T18:00 |
 
 ## Waiting for entry
 
@@ -29,6 +27,8 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 | # | Coin | Result | After costs | P&L | Closed |
 |---|---|---|---|---|---|
+| 108 | $TWO | STOP | -18% | $-9.17 | 2026-12-25T17:49 |
+| 113 | $Jesus | STOP | -18% | $-9.17 | 2026-12-25T17:49 |
 | 110 | $SOLC | STOP | -30% | $-14.77 | 2026-12-25T10:45 |
 | 107 | $AgenC | STOP | -18% | $-9.17 | 2026-12-24T23:02 |
 | 111 | $Qavvi | STOP | -18% | $-9.17 | 2026-12-24T17:48 |
@@ -37,10 +37,9 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 | 98 | $LAMPORT | TARGET | +148% | $+74.06 | 2026-12-23T07:20 |
 | 96 | $CLANKER | TARGET | +72% | $+36.08 | 2026-12-23T00:33 |
 | 104 | $Cheese | STOP | -37% | $-18.74 | 2026-12-23T00:33 |
-| 105 | $CLANKER | STOP | -18% | $-9.17 | 2026-12-23T00:33 |
-| 103 | $testicle | STOP | -28% | $-14.21 | 2026-12-22T19:26 |
 
 ## Last run
 
-- $SOLC: closed (stopped out), -30% after costs, $-14.77
-- $JOB (score 49): WAIT, buy if it reaches 0.000848191 within 24h, stop 0.000715386
+- $TWO: closed (stopped out), -18% after costs, $-9.17
+- $Jesus: closed (stopped out), -18% after costs, $-9.17
+- daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)

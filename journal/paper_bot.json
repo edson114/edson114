@@ -1,7 +1,7 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 116.87902425504024,
+ "cash": 198.54569092170692,
  "next_id": 115,
  "positions": [
   {
@@ -2538,12 +2538,15 @@
    "score": 41.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 43.27,
+   "status": "closed",
+   "value_usd": 40.83,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 100,
-   "last_price": 0.0016915803425243126,
-   "event": "NONE"
+   "last_price": 0.0014424348615483316,
+   "event": "STOP",
+   "closed_ts": "2026-12-25T17:49:58.126958+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
   },
   {
    "id": 109,
@@ -2632,10 +2635,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 86.35,
+   "value_usd": 90.09,
    "filled_ts": "2026-12-24T18:00:00+00:00",
    "journal_id": 104,
-   "last_price": 0.0004729335223645589,
+   "last_price": 0.0005190325336544045,
    "event": "TARGET"
   },
   {
@@ -2652,12 +2655,15 @@
    "score": 68.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 48.58,
+   "status": "closed",
+   "value_usd": 40.83,
    "filled_ts": "2026-12-25T00:30:00+00:00",
    "journal_id": 105,
-   "last_price": 0.00017236088335064543,
-   "event": "NONE"
+   "last_price": 8.955694865575693e-05,
+   "event": "STOP",
+   "closed_ts": "2026-12-25T17:49:58.126958+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
   },
   {
    "id": 114,
@@ -2677,10 +2683,11 @@
    "value_usd": 50.0
   }
  ],
- "runs": 102,
- "last_run": "2026-12-25T10:45:28.276528+00:00",
+ "runs": 103,
+ "last_run": "2026-12-25T17:49:58.126958+00:00",
  "last_log": [
-  "$SOLC: closed (stopped out), -30% after costs, $-14.77",
-  "$JOB (score 49): WAIT, buy if it reaches 0.000848191 within 24h, stop 0.000715386"
+  "$TWO: closed (stopped out), -18% after costs, $-9.17",
+  "$Jesus: closed (stopped out), -18% after costs, $-9.17",
+  "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
  ]
 }
