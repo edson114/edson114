@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 131.64408492867565,
- "next_id": 114,
+ "cash": 116.87902425504024,
+ "next_id": 115,
  "positions": [
   {
    "id": 1,
@@ -2539,10 +2539,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 47.03,
+   "value_usd": 43.27,
    "filled_ts": "2026-12-23T00:45:00+00:00",
    "journal_id": 100,
-   "last_price": 0.0018384931817598065,
+   "last_price": 0.0016915803425243126,
    "event": "NONE"
   },
   {
@@ -2583,12 +2583,15 @@
    "score": 64.9,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 42.86,
+   "status": "closed",
+   "value_usd": 35.23,
    "filled_ts": "2026-12-23T21:30:00+00:00",
    "journal_id": 102,
-   "last_price": 0.002272439730364495,
-   "event": "NONE"
+   "last_price": 0.001598692765281682,
+   "event": "STOP",
+   "closed_ts": "2026-12-25T10:45:28.276528+00:00",
+   "ret": -0.2665379976960842,
+   "ret_net": -0.2953012134727083
   },
   {
    "id": 111,
@@ -2629,10 +2632,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 89.87,
+   "value_usd": 86.35,
    "filled_ts": "2026-12-24T18:00:00+00:00",
    "journal_id": 104,
-   "last_price": 0.0005163704416751328,
+   "last_price": 0.0004729335223645589,
    "event": "TARGET"
   },
   {
@@ -2650,16 +2653,34 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 44.22,
+   "value_usd": 48.58,
    "filled_ts": "2026-12-25T00:30:00+00:00",
    "journal_id": 105,
-   "last_price": 0.00015690371062795618,
+   "last_price": 0.00017236088335064543,
    "event": "NONE"
+  },
+  {
+   "id": 114,
+   "symbol": "JOB",
+   "contract": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+   "chain": "solana",
+   "scan_ts": "2026-12-25T10:45:28.276528+00:00",
+   "action": "WAIT",
+   "price": 0.0007751,
+   "entry": 0.0008481912441879819,
+   "stop": 0.0007153863442837584,
+   "score": 49.1,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 101,
- "last_run": "2026-12-25T03:12:31.319348+00:00",
+ "runs": 102,
+ "last_run": "2026-12-25T10:45:28.276528+00:00",
  "last_log": [
-  "$Jesus: bought $50 at 0.000170457"
+  "$SOLC: closed (stopped out), -30% after costs, $-14.77",
+  "$JOB (score 49): WAIT, buy if it reaches 0.000848191 within 24h, stop 0.000715386"
  ]
 }
