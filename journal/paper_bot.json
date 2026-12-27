@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 160.99667131386377,
- "next_id": 118,
+ "cash": 60.99667131386377,
+ "next_id": 120,
  "positions": [
   {
    "id": 1,
@@ -2635,10 +2635,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 70.48,
+   "value_usd": 68.67,
    "filled_ts": "2026-12-24T18:00:00+00:00",
    "journal_id": 104,
-   "last_price": 0.00027705132247544517,
+   "last_price": 0.00025472758054134444,
    "event": "TARGET"
   },
   {
@@ -2747,11 +2747,46 @@
    "closed_ts": "2026-12-26T16:29:47.513889+00:00",
    "ret": -0.35,
    "ret_net": -0.37549019607843137
+  },
+  {
+   "id": 118,
+   "symbol": "$1T",
+   "contract": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
+   "pool": "FE58hQfCyB2GGRtW9FscJvR3vHkxqhfSKtS5rgVZDAC9",
+   "chain": "solana",
+   "scan_ts": "2026-12-27T00:54:52.722783+00:00",
+   "action": "WAIT",
+   "price": 0.0002104,
+   "entry": 0.0010167825821160122,
+   "stop": 0.000660908678375408,
+   "score": 61.3,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 119,
+   "symbol": "SOLC",
+   "contract": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "chain": "solana",
+   "scan_ts": "2026-12-27T00:54:52.722783+00:00",
+   "action": "WAIT",
+   "price": 0.001292,
+   "entry": 0.0013767224952926055,
+   "stop": 0.0011443563472399248,
+   "score": 54.8,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 108,
- "last_run": "2026-12-26T20:57:46.771315+00:00",
+ "runs": 109,
+ "last_run": "2026-12-27T00:54:52.722783+00:00",
  "last_log": [
-  "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
+  "$$1T (score 61): WAIT, buy if it reaches 0.00101678 within 24h, stop 0.000660909",
+  "$SOLC (score 55): WAIT, buy if it reaches 0.00137672 within 24h, stop 0.00114436"
  ]
 }
