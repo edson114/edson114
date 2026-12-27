@@ -2,7 +2,7 @@
  "version": 1,
  "starting_cash": 1000.0,
  "cash": 60.99667131386377,
- "next_id": 120,
+ "next_id": 121,
  "positions": [
   {
    "id": 1,
@@ -2635,10 +2635,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 68.67,
+   "value_usd": 69.77,
    "filled_ts": "2026-12-24T18:00:00+00:00",
    "journal_id": 104,
-   "last_price": 0.00025472758054134444,
+   "last_price": 0.0002682677038919193,
    "event": "TARGET"
   },
   {
@@ -2697,8 +2697,9 @@
    "score": 65.2,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "expired",
+   "value_usd": 50.0,
+   "closed_ts": "2026-12-27T07:21:44.658706+00:00"
   },
   {
    "id": 116,
@@ -2781,12 +2782,29 @@
    "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
+  },
+  {
+   "id": 120,
+   "symbol": "486",
+   "contract": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
+   "pool": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+   "chain": "solana",
+   "scan_ts": "2026-12-27T07:21:44.658706+00:00",
+   "action": "BUY NOW",
+   "price": 0.0003685,
+   "entry": 0.0003685,
+   "stop": 0.00028572620862934387,
+   "score": 61.2,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 109,
- "last_run": "2026-12-27T00:54:52.722783+00:00",
+ "runs": 110,
+ "last_run": "2026-12-27T07:21:44.658706+00:00",
  "last_log": [
-  "$$1T (score 61): WAIT, buy if it reaches 0.00101678 within 24h, stop 0.000660909",
-  "$SOLC (score 55): WAIT, buy if it reaches 0.00137672 within 24h, stop 0.00114436"
+  "$AgenC: entry 0.00224576 never reached, order expired",
+  "$486 (score 61): BUY NOW, buy at the scan price, stop 0.000285726"
  ]
 }
