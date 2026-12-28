@@ -1,8 +1,8 @@
-# Paper Bot: 2026-12-28 09:55 UTC
+# Paper Bot: 2026-12-28 20:53 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $228.97** (-77.1% vs the $1,000 start). Cash $130.32, 1 open, 1 pending, 111 closed. Runs: 114.
+**Equity: $236.08** (-76.4% vs the $1,000 start). Cash $130.32, 1 open, 1 pending, 111 closed. Runs: 115.
 
 Phase 1 progress: 111/50 closed trades (1 open)  
 Win rate: 13% (14 wins, 97 losses)  
@@ -15,7 +15,7 @@ Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 123 | $TROLL | 0.02551 | 0.025833 | $48.65 | -3% | 0.0216835 | 2026-12-28T01:30 |
+| 123 | $TROLL | 0.02551 | 0.0296116 | $55.76 | +12% | 0.0216835 | 2026-12-28T01:30 |
 
 ## Waiting for entry
 
@@ -40,6 +40,4 @@ Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 ## Last run
 
-- $OpiumBird: closed (stopped out), -33% after costs, $-16.71
-- $TROLL: bought $50 at 0.02551
 - daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)

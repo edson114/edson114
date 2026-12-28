@@ -2881,10 +2881,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 48.65,
+   "value_usd": 55.76,
    "filled_ts": "2026-12-28T01:30:00+00:00",
    "journal_id": 112,
-   "last_price": 0.025832965249174528,
+   "last_price": 0.02961161377018713,
    "event": "NONE"
   },
   {
@@ -2905,11 +2905,9 @@
    "value_usd": 50.0
   }
  ],
- "runs": 114,
- "last_run": "2026-12-28T09:55:31.886118+00:00",
+ "runs": 115,
+ "last_run": "2026-12-28T20:53:07.296690+00:00",
  "last_log": [
-  "$OpiumBird: closed (stopped out), -33% after costs, $-16.71",
-  "$TROLL: bought $50 at 0.02551",
   "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
  ]
 }
