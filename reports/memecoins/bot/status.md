@@ -1,27 +1,29 @@
-# Paper Bot: 2026-12-28 20:53 UTC
+# Paper Bot: 2026-12-29 03:45 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $236.08** (-76.4% vs the $1,000 start). Cash $130.32, 1 open, 1 pending, 111 closed. Runs: 115.
+**Equity: $238.13** (-76.2% vs the $1,000 start). Cash $30.32, 1 open, 3 pending, 111 closed. Runs: 116.
 
 Phase 1 progress: 111/50 closed trades (1 open)  
 Win rate: 13% (14 wins, 97 losses)  
 Average win: +50.6%   Average loss: -23.2%  
 Expectancy: -13.9% per trade  
-Total P&L: $-769.77   Today: $-35.95  
-Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
+Total P&L: $-769.77   Today: $+0.00  
+Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Open
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 123 | $TROLL | 0.02551 | 0.0296116 | $55.76 | +12% | 0.0216835 | 2026-12-28T01:30 |
+| 123 | $TROLL | 0.02551 | 0.0306988 | $57.81 | +16% | 0.0216835 | 2026-12-28T01:30 |
 
 ## Waiting for entry
 
 | # | Coin | Score | Entry | Stop | Expires |
 |---|---|---|---|---|---|
-| 124 | $Hedwig | 28 | 0.000320529 | 0.000272449 | 12-29 01:18 |
+| 125 | $SOLC | 72 | 0.00072025 | 0.00051816 | 12-30 03:45 |
+| 126 | $Punch | 64 | 0.000903535 | 0.000768005 | 12-30 03:45 |
+| 127 | $486 | 61 | 0.000315584 | 0.000268246 | 12-30 03:45 |
 
 ## Last closed
 
@@ -40,4 +42,7 @@ Daily loss limit (-3% of $1,000 = -$30): HIT: stop trading today
 
 ## Last run
 
-- daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)
+- $Hedwig: entry 0.000320529 never reached, order expired
+- $SOLC (score 72): WAIT, buy if it reaches 0.00072025 within 24h, stop 0.00051816
+- $Punch (score 64): WAIT, buy if it reaches 0.000903535 within 24h, stop 0.000768005
+- $486 (score 61): WAIT, buy if it reaches 0.000315584 within 24h, stop 0.000268246

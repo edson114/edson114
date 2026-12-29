@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 130.32358904239618,
- "next_id": 125,
+ "cash": 30.32358904239618,
+ "next_id": 128,
  "positions": [
   {
    "id": 1,
@@ -2881,10 +2881,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 55.76,
+   "value_usd": 57.81,
    "filled_ts": "2026-12-28T01:30:00+00:00",
    "journal_id": 112,
-   "last_price": 0.02961161377018713,
+   "last_price": 0.030698832196412017,
    "event": "NONE"
   },
   {
@@ -2901,13 +2901,68 @@
    "score": 28.4,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "expired",
+   "value_usd": 50.0,
+   "closed_ts": "2026-12-29T03:45:31.596386+00:00"
+  },
+  {
+   "id": 125,
+   "symbol": "SOLC",
+   "contract": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+   "pool": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+   "chain": "solana",
+   "scan_ts": "2026-12-29T03:45:31.596386+00:00",
+   "action": "WAIT",
+   "price": 0.0008692,
+   "entry": 0.0007202495880959737,
+   "stop": 0.000518160140562249,
+   "score": 71.5,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 126,
+   "symbol": "Punch",
+   "contract": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "chain": "solana",
+   "scan_ts": "2026-12-29T03:45:31.596386+00:00",
+   "action": "WAIT",
+   "price": 0.000876,
+   "entry": 0.00090353498529077,
+   "stop": 0.0007680047374971545,
+   "score": 63.7,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 127,
+   "symbol": "486",
+   "contract": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
+   "pool": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+   "chain": "solana",
+   "scan_ts": "2026-12-29T03:45:31.596386+00:00",
+   "action": "WAIT",
+   "price": 0.0003082,
+   "entry": 0.0003155837607988284,
+   "stop": 0.00026824619667900417,
+   "score": 60.9,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 115,
- "last_run": "2026-12-28T20:53:07.296690+00:00",
+ "runs": 116,
+ "last_run": "2026-12-29T03:45:31.596386+00:00",
  "last_log": [
-  "daily loss limit hit (-$30 realized today): no new trades until tomorrow (UTC)"
+  "$Hedwig: entry 0.000320529 never reached, order expired",
+  "$SOLC (score 72): WAIT, buy if it reaches 0.00072025 within 24h, stop 0.00051816",
+  "$Punch (score 64): WAIT, buy if it reaches 0.000903535 within 24h, stop 0.000768005",
+  "$486 (score 61): WAIT, buy if it reaches 0.000315584 within 24h, stop 0.000268246"
  ]
 }
