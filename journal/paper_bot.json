@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 30.32358904239618,
- "next_id": 128,
+ "cash": 21.156922375729522,
+ "next_id": 129,
  "positions": [
   {
    "id": 1,
@@ -2881,10 +2881,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 57.81,
+   "value_usd": 60.55,
    "filled_ts": "2026-12-28T01:30:00+00:00",
    "journal_id": 112,
-   "last_price": 0.030698832196412017,
+   "last_price": 0.03215370649078188,
    "event": "NONE"
   },
   {
@@ -2919,8 +2919,12 @@
    "score": 71.5,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 60.98,
+   "filled_ts": "2026-12-29T07:30:00+00:00",
+   "journal_id": 113,
+   "last_price": 0.0009143330375312414,
+   "event": "NONE"
   },
   {
    "id": 126,
@@ -2936,8 +2940,12 @@
    "score": 63.7,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 45.08,
+   "filled_ts": "2026-12-29T05:30:00+00:00",
+   "journal_id": 114,
+   "last_price": 0.0008478408616505808,
+   "event": "NONE"
   },
   {
    "id": 127,
@@ -2953,16 +2961,41 @@
    "score": 60.9,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "closed",
+   "value_usd": 40.83,
+   "filled_ts": "2026-12-29T04:45:00+00:00",
+   "journal_id": 115,
+   "last_price": 0.00025587802747511216,
+   "event": "STOP",
+   "closed_ts": "2026-12-29T12:44:23.178950+00:00",
+   "ret": -0.15000000000000002,
+   "ret_net": -0.18333333333333335
+  },
+  {
+   "id": 128,
+   "symbol": "2027",
+   "contract": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+   "pool": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
+   "chain": "solana",
+   "scan_ts": "2026-12-29T12:44:23.178950+00:00",
+   "action": "WAIT",
+   "price": 0.00183,
+   "entry": 0.0016990487600389624,
+   "stop": 0.001339980400331791,
+   "score": 64.7,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 116,
- "last_run": "2026-12-29T03:45:31.596386+00:00",
+ "runs": 117,
+ "last_run": "2026-12-29T12:44:23.178950+00:00",
  "last_log": [
-  "$Hedwig: entry 0.000320529 never reached, order expired",
-  "$SOLC (score 72): WAIT, buy if it reaches 0.00072025 within 24h, stop 0.00051816",
-  "$Punch (score 64): WAIT, buy if it reaches 0.000903535 within 24h, stop 0.000768005",
-  "$486 (score 61): WAIT, buy if it reaches 0.000315584 within 24h, stop 0.000268246"
+  "$SOLC: bought $50 at 0.00072025",
+  "$Punch: bought $50 at 0.000903535",
+  "$486: bought $50 at 0.000315584",
+  "$486: closed (stopped out), -18% after costs, $-9.17",
+  "$2027 (score 65): WAIT, buy if it reaches 0.00169905 within 24h, stop 0.00133998"
  ]
 }
