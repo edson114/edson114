@@ -2881,10 +2881,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 58.16,
+   "value_usd": 58.72,
    "filled_ts": "2026-12-28T01:30:00+00:00",
    "journal_id": 112,
-   "last_price": 0.030883291610405914,
+   "last_price": 0.031183128269112813,
    "event": "NONE"
   },
   {
@@ -2920,10 +2920,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 91.47,
+   "value_usd": 84.71,
    "filled_ts": "2026-12-29T07:30:00+00:00",
    "journal_id": 113,
-   "last_price": 0.0013022932746275966,
+   "last_price": 0.001099727239198386,
    "event": "TARGET"
   },
   {
@@ -3013,10 +3013,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 47.16,
+   "value_usd": 42.48,
    "filled_ts": "2026-12-29T21:00:00+00:00",
    "journal_id": 117,
-   "last_price": 0.00778946682893574,
+   "last_price": 0.0070161313928255396,
    "event": "NONE"
   },
   {
@@ -3034,17 +3034,14 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 52.03,
+   "value_usd": 45.84,
    "filled_ts": "2026-12-30T00:30:00+00:00",
    "journal_id": 118,
-   "last_price": 0.0009345861616064592,
+   "last_price": 0.0008235430043263272,
    "event": "NONE"
   }
  ],
- "runs": 119,
- "last_run": "2026-12-30T01:54:58.855357+00:00",
- "last_log": [
-  "$CLAUDIA: bought $50 at 0.007934",
-  "$$1: bought $50 at 0.000862967"
- ]
+ "runs": 120,
+ "last_run": "2026-12-30T09:29:24.825503+00:00",
+ "last_log": []
 }
