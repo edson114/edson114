@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 5.925619650667443,
- "next_id": 135,
+ "cash": 54.758965998898134,
+ "next_id": 137,
  "positions": [
   {
    "id": 1,
@@ -2922,12 +2922,15 @@
    "score": 71.5,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 120.72,
+   "status": "closed",
+   "value_usd": 115.38,
    "filled_ts": "2026-12-29T07:30:00+00:00",
    "journal_id": 113,
-   "last_price": 0.0021794532560785555,
-   "event": "TARGET"
+   "last_price": 0.0020192094269287854,
+   "event": "TARGET",
+   "closed_ts": "2027-01-01T11:21:41.375715+00:00",
+   "ret": 1.4017428543532358,
+   "ret_net": 1.3075568600648735
   },
   {
    "id": 126,
@@ -3040,10 +3043,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 57.69,
+   "value_usd": 55.33,
    "filled_ts": "2026-12-30T00:30:00+00:00",
    "journal_id": 118,
-   "last_price": 0.0010362585281625482,
+   "last_price": 0.0009939909979493286,
    "event": "NONE"
   },
   {
@@ -3125,17 +3128,57 @@
    "score": 44.1,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "open",
-   "value_usd": 39.64,
+   "status": "closed",
+   "value_usd": 33.46,
    "filled_ts": "2026-12-31T22:15:00+00:00",
    "journal_id": 121,
-   "last_price": 0.0011348822442346597,
-   "event": "NONE"
+   "last_price": 0.0009478718361184781,
+   "event": "STOP",
+   "closed_ts": "2027-01-01T11:21:41.375715+00:00",
+   "ret": -0.3035793181247599,
+   "ret_net": -0.3308899331002596
+  },
+  {
+   "id": 135,
+   "symbol": "SIR",
+   "contract": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+   "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+   "chain": "solana",
+   "scan_ts": "2027-01-01T11:21:41.375715+00:00",
+   "action": "BUY NOW",
+   "price": 0.001048,
+   "entry": 0.001048,
+   "stop": 0.0008157262531587988,
+   "score": 62.8,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
+  },
+  {
+   "id": 136,
+   "symbol": "KINS",
+   "contract": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
+   "pool": "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W",
+   "chain": "solana",
+   "scan_ts": "2027-01-01T11:21:41.375715+00:00",
+   "action": "WAIT",
+   "price": 0.001459,
+   "entry": 0.0012641930664150736,
+   "stop": 0.0009995117219231701,
+   "score": 54.5,
+   "mode": "standard",
+   "stake_usd": 50.0,
+   "status": "pending",
+   "value_usd": 50.0
   }
  ],
- "runs": 126,
- "last_run": "2027-01-01T02:49:53.398851+00:00",
+ "runs": 127,
+ "last_run": "2027-01-01T11:21:41.375715+00:00",
  "last_log": [
-  "$AINN: bought $50 at 0.00137537"
+  "$SOLC: closed (took profits), +131% after costs, $+65.38",
+  "$AINN: closed (stopped out), -33% after costs, $-16.54",
+  "$SIR (score 63): BUY NOW, buy at the scan price, stop 0.000815726",
+  "$KINS (score 54): WAIT, buy if it reaches 0.00126419 within 24h, stop 0.000999512"
  ]
 }
