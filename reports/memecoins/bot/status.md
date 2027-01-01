@@ -1,29 +1,29 @@
-# Paper Bot: 2026-12-31 21:55 UTC
+# Paper Bot: 2027-01-01 02:49 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $289.43** (-71.1% vs the $1,000 start). Cash $5.93, 2 open, 2 pending, 118 closed. Runs: 125.
+**Equity: $273.98** (-72.6% vs the $1,000 start). Cash $5.93, 3 open, 1 pending, 118 closed. Runs: 126.
 
-Phase 1 progress: 118/50 closed trades (2 open)  
+Phase 1 progress: 118/50 closed trades (3 open)  
 Win rate: 14% (16 wins, 102 losses)  
 Average win: +47.4%   Average loss: -23.0%  
 Expectancy: -13.4% per trade  
-Total P&L: $-794.18   Today: $-23.05  
+Total P&L: $-794.18   Today: $+0.00  
 Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Open
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 125 | $SOLC | 0.00072025 | 0.00228617 | $124.28 | +149% | 0.00051816 | 2026-12-29T07:30 |
-| 130 | $$1 | 0.000862967 | 0.00106381 | $59.22 | +18% | 0.000733522 | 2026-12-30T00:30 |
+| 125 | $SOLC | 0.00072025 | 0.00217945 | $120.72 | +141% | 0.00051816 | 2026-12-29T07:30 |
+| 130 | $$1 | 0.000862967 | 0.00103626 | $57.69 | +15% | 0.000733522 | 2026-12-30T00:30 |
+| 134 | $AINN | 0.00137537 | 0.00113488 | $39.64 | -21% | 0.000957837 | 2026-12-31T22:15 |
 
 ## Waiting for entry
 
 | # | Coin | Score | Entry | Stop | Expires |
 |---|---|---|---|---|---|
 | 133 | $faucet | 47 | 0.000483389 | 0.000314203 | 01-01 21:55 |
-| 134 | $AINN | 44 | 0.00137537 | 0.000957837 | 01-01 21:55 |
 
 ## Last closed
 
@@ -42,8 +42,4 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 ## Last run
 
-- $Punch: closed (stopped out), -20% after costs, $-9.82
-- $2027: bought $50 at 0.000891
-- $2027: closed (stopped out), -24% after costs, $-11.83
-- $faucet (score 47): WAIT, buy if it reaches 0.000483389 within 24h, stop 0.000314203
-- $AINN (score 44): WAIT, buy if it reaches 0.00137537 within 24h, stop 0.000957837
+- $AINN: bought $50 at 0.00137537

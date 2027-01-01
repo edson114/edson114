@@ -2923,10 +2923,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 124.28,
+   "value_usd": 120.72,
    "filled_ts": "2026-12-29T07:30:00+00:00",
    "journal_id": 113,
-   "last_price": 0.0022861654416733482,
+   "last_price": 0.0021794532560785555,
    "event": "TARGET"
   },
   {
@@ -3040,10 +3040,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 59.22,
+   "value_usd": 57.69,
    "filled_ts": "2026-12-30T00:30:00+00:00",
    "journal_id": 118,
-   "last_price": 0.001063814702760963,
+   "last_price": 0.0010362585281625482,
    "event": "NONE"
   },
   {
@@ -3125,17 +3125,17 @@
    "score": 44.1,
    "mode": "standard",
    "stake_usd": 50.0,
-   "status": "pending",
-   "value_usd": 50.0
+   "status": "open",
+   "value_usd": 39.64,
+   "filled_ts": "2026-12-31T22:15:00+00:00",
+   "journal_id": 121,
+   "last_price": 0.0011348822442346597,
+   "event": "NONE"
   }
  ],
- "runs": 125,
- "last_run": "2026-12-31T21:55:32.654541+00:00",
+ "runs": 126,
+ "last_run": "2027-01-01T02:49:53.398851+00:00",
  "last_log": [
-  "$Punch: closed (stopped out), -20% after costs, $-9.82",
-  "$2027: bought $50 at 0.000891",
-  "$2027: closed (stopped out), -24% after costs, $-11.83",
-  "$faucet (score 47): WAIT, buy if it reaches 0.000483389 within 24h, stop 0.000314203",
-  "$AINN (score 44): WAIT, buy if it reaches 0.00137537 within 24h, stop 0.000957837"
+  "$AINN: bought $50 at 0.00137537"
  ]
 }

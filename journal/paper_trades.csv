@@ -119,3 +119,4 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 118,OPEN,1,GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump,2026-12-30,0.0008629673479,50.00,57939.61975,0,0,,,,,no,yes,"paper bot, WAIT, score 48"
 119,CLOSED,PUNCH,NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump,2026-12-31,0.001183,50.00,42265.42688,42265.42688,40.18,2026-12-31,0.000950543162,-9.82,-19.6,no,yes,"paper bot, BUY NOW, score 64 | paper bot exit: STOP"
 120,CLOSED,2027,8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump,2026-12-31,0.000891,50.00,56116.72278,56116.72278,38.17,2026-12-31,0.0006802456097,-11.83,-23.7,no,yes,"paper bot, BUY NOW, score 58 | paper bot exit: STOP"
+121,OPEN,AINN,kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump,2026-12-31,0.001375371742,50.00,36353.80783,0,0,,,,,no,yes,"paper bot, WAIT, score 44"
