@@ -3181,10 +3181,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 79.9,
+   "value_usd": 77.15,
    "filled_ts": "2027-01-01T14:15:00+00:00",
    "journal_id": 123,
-   "last_price": 0.0016767238577285763,
+   "last_price": 0.0015319129523679166,
    "event": "TARGET"
   },
   {
@@ -3202,10 +3202,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 43.88,
+   "value_usd": 41.72,
    "filled_ts": "2027-01-01T20:00:00+00:00",
    "journal_id": 124,
-   "last_price": 0.026835705961367615,
+   "last_price": 0.025517574465986282,
    "event": "NONE"
   },
   {
@@ -3267,11 +3267,7 @@
    "value_usd": 50.0
   }
  ],
- "runs": 130,
- "last_run": "2027-01-02T07:53:25.452238+00:00",
- "last_log": [
-  "$WAR: bought $50 at 0.000229177",
-  "$WAR: closed (stopped out), -38% after costs, $-18.77",
-  "$POPCAT (score 55): WAIT, buy if it reaches 0.0301883 within 24h, stop 0.02566"
- ]
+ "runs": 131,
+ "last_run": "2027-01-02T15:27:28.107036+00:00",
+ "last_log": []
 }

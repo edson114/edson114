@@ -1,8 +1,8 @@
-# Paper Bot: 2027-01-02 07:53 UTC
+# Paper Bot: 2027-01-02 15:27 UTC
 
 > **Paper trading only:** no wallet, no real orders. It trades the scanner's picks under the plan's rules with $50 per trade and 2% costs each way, to find out whether the scan makes money before any real money is automated.
 
-**Equity: $249.61** (-75.0% vs the $1,000 start). Cash $25.83, 2 open, 2 pending, 123 closed. Runs: 130.
+**Equity: $244.70** (-75.5% vs the $1,000 start). Cash $25.83, 2 open, 2 pending, 123 closed. Runs: 131.
 
 Phase 1 progress: 123/50 closed trades (2 open)  
 Win rate: 15% (18 wins, 105 losses)  
@@ -15,8 +15,8 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 
 | # | Coin | Entry | Now | Value | P&L after costs | Stop | Since |
 |---|---|---|---|---|---|---|---|
-| 136 | $KINS | 0.00126419 | 0.00167672 | $79.90 | +60% | 0.000999512 | 2027-01-01T14:15 |
-| 137 | $TROLL | 0.02938 | 0.0268357 | $43.88 | -12% | 0.024973 | 2027-01-01T20:00 |
+| 136 | $KINS | 0.00126419 | 0.00153191 | $77.15 | +54% | 0.000999512 | 2027-01-01T14:15 |
+| 137 | $TROLL | 0.02938 | 0.0255176 | $41.72 | -17% | 0.024973 | 2027-01-01T20:00 |
 
 ## Waiting for entry
 
@@ -39,9 +39,3 @@ Daily loss limit (-3% of $1,000 = -$30): ok
 | 129 | $CLAUDIA | STOP | -18% | $-9.17 | 2026-12-31T15:25 |
 | 123 | $TROLL | NONE | +16% | $+7.77 | 2026-12-31T06:43 |
 | 126 | $Punch | STOP | -18% | $-9.17 | 2026-12-29T20:50 |
-
-## Last run
-
-- $WAR: bought $50 at 0.000229177
-- $WAR: closed (stopped out), -38% after costs, $-18.77
-- $POPCAT (score 55): WAIT, buy if it reaches 0.0301883 within 24h, stop 0.02566
