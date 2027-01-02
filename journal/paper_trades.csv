@@ -123,3 +123,4 @@ id,status,symbol,contract,opened_at,entry_price,cost_usd,tokens,tokens_sold,proc
 122,CLOSED,SIR,9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump,2027-01-01,0.001048,50.00,47709.92366,47709.92366,37.39,2027-01-01,0.0007837369884,-12.61,-25.2,no,yes,"paper bot, BUY NOW, score 63 | paper bot exit: STOP"
 123,OPEN,KINS,Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump,2027-01-01,0.001264193066,50.00,39550.92092,0,0,,,,,no,yes,"paper bot, WAIT, score 54"
 124,OPEN,TROLL,5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2,2027-01-01,0.02938,50.00,1701.837985,0,0,,,,,no,yes,"paper bot, BUY NOW, score 56"
+125,CLOSED,WAR,Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump,2027-01-02,0.0002291773683,50.00,218171.63,218171.63,31.23,2027-01-02,0.0001431235133,-18.77,-37.5,no,yes,"paper bot, WAIT, score 34 | paper bot exit: STOP"

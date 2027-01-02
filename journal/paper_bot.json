@@ -1,8 +1,8 @@
 {
  "version": 1,
  "starting_cash": 1000.0,
- "cash": 44.60698469704681,
- "next_id": 140,
+ "cash": 25.832474893125237,
+ "next_id": 141,
  "positions": [
   {
    "id": 1,
@@ -3181,10 +3181,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 80.77,
+   "value_usd": 79.9,
    "filled_ts": "2027-01-01T14:15:00+00:00",
    "journal_id": 123,
-   "last_price": 0.0017227553262953515,
+   "last_price": 0.0016767238577285763,
    "event": "TARGET"
   },
   {
@@ -3202,10 +3202,10 @@
    "mode": "standard",
    "stake_usd": 50.0,
    "status": "open",
-   "value_usd": 44.86,
+   "value_usd": 43.88,
    "filled_ts": "2027-01-01T20:00:00+00:00",
    "journal_id": 124,
-   "last_price": 0.027433255673268684,
+   "last_price": 0.026835705961367615,
    "event": "NONE"
   },
   {
@@ -3239,17 +3239,39 @@
    "score": 34.3,
    "mode": "standard",
    "stake_usd": 50.0,
+   "status": "closed",
+   "value_usd": 31.23,
+   "filled_ts": "2027-01-02T01:30:00+00:00",
+   "journal_id": 125,
+   "last_price": 3.405619056032566e-05,
+   "event": "STOP",
+   "closed_ts": "2027-01-02T07:53:25.452238+00:00",
+   "ret": -0.35,
+   "ret_net": -0.37549019607843137
+  },
+  {
+   "id": 140,
+   "symbol": "POPCAT",
+   "contract": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
+   "chain": "solana",
+   "scan_ts": "2027-01-02T07:53:25.452238+00:00",
+   "action": "WAIT",
+   "price": 0.02842,
+   "entry": 0.030188266912918846,
+   "stop": 0.02566002687598102,
+   "score": 54.6,
+   "mode": "standard",
+   "stake_usd": 50.0,
    "status": "pending",
    "value_usd": 50.0
   }
  ],
- "runs": 129,
- "last_run": "2027-01-02T01:15:50.941647+00:00",
+ "runs": 130,
+ "last_run": "2027-01-02T07:53:25.452238+00:00",
  "last_log": [
-  "$$1: closed (72h time limit), +5% after costs, $+2.46",
-  "$faucet: entry 0.000483389 never reached, order expired",
-  "$TROLL: bought $50 at 0.02938",
-  "$SAM (score 40): WAIT, buy if it reaches 0.000450083 within 24h, stop 0.000292554",
-  "$WAR (score 34): WAIT, buy if it reaches 0.000229177 within 24h, stop 0.000148965"
+  "$WAR: bought $50 at 0.000229177",
+  "$WAR: closed (stopped out), -38% after costs, $-18.77",
+  "$POPCAT (score 55): WAIT, buy if it reaches 0.0301883 within 24h, stop 0.02566"
  ]
 }
